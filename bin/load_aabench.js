@@ -474,6 +474,7 @@ const modelNameFromAA = {
   "Nanbeige4.1-3B": "Nanbeige4.1-3B",
   // AABench name: Our data name
   // Append the latest at the top.
+  "NVIDIA Nemotron 3 Nano 30B A3B (Reasoning)": "Nemotron 3 Nano 30B A3B",
   "Nanbeige4.3-33B": "Nanbeige 4.3 33B",
   "Mistral Large 4 (High)": "Mistral Large 4",
   "Mistral Large 4 (Medium)": "Mistral Large 4 medium",
