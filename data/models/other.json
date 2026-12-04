@@ -266,7 +266,7 @@
         },
         {
           "name": "ArtificialAnalysis Intelligence Index",
-          "score": 20.41,
+          "score": 20.36,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -394,7 +394,7 @@
         },
         {
           "name": "Vals Index",
-          "score": 43.66,
+          "score": 41.38,
           "source": "https://www.vals.ai/models/inception_mercury-3"
         },
         {
@@ -916,7 +916,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": -396.55,
+          "score": -393.82,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         }
       ]

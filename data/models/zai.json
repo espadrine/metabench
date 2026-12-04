@@ -114,7 +114,7 @@
         },
         {
           "name": "ArtificialAnalysis Intelligence Index",
-          "score": 27.75,
+          "score": 27.74,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -169,7 +169,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1649.37,
+          "score": 1651,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -199,7 +199,7 @@
         },
         {
           "name": "Vals Index",
-          "score": 50.86,
+          "score": 49.48,
           "source": "https://www.vals.ai/models/zai_glm-5.3-flash"
         },
         {
@@ -344,8 +344,308 @@
         },
         {
           "name": "FrontierCode 2.0",
-          "score": 17.61,
+          "score": 17.2,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 27.8,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Vals Index",
+          "score": 50.9,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 14.2,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "DeepSWE 1.1",
+          "score": 63.4,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 4.8,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 32.8,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Terminal-Bench 2.1 (Pi harness)",
+          "score": 84.3,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Terminal-Bench 2.1 (Terminus)",
+          "score": 84.3,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Vibe Code Bench",
+          "score": 30.8,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "SWE-Marathon 1.1",
+          "score": 38.8,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "SWE-bench Multilingual",
+          "score": 88.9,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "SWE-bench Verified",
+          "score": 92,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "PostTrainBench v1.2",
+          "score": 36.8,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "MCP-Atlas (Public)",
+          "score": 82,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1451,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1649,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "JobBench",
+          "score": 60.7,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 60.4,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "EnterpriseOps-Gym",
+          "score": 33.2,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "EnterpriseBench-CoreCraft",
+          "score": 46.7,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "τ³ Banking",
+          "score": 47.2,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Finance Agent v2.1",
+          "score": 60.6,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Excel Modeling Benchmark v1.1",
+          "score": 66.3,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Tax Agent Bench",
+          "score": 62,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "DAYJOB (Finance)",
+          "score": 7.3,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Apex-Accounting v1.1 (pass@1)",
+          "score": 12.3,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Apex-Accounting v1.1 (mean)",
+          "score": 53.7,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Harvey LAB v1.1",
+          "score": 10.4,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Legal Research Bench",
+          "score": 45.2,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "DesignArena Website",
+          "score": 1270,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "DesignArena Game Dev",
+          "score": 1276,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "DesignArena 3D Design",
+          "score": 1314,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Code Arena",
+          "score": 1607,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "AA-3D",
+          "score": 937,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Code2Video-AA",
+          "score": 975,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Humanity's Sixth Sense",
+          "score": 26.8,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "BabyVision",
+          "score": 53.4,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "BabyVision (with tools)",
+          "score": 82.6,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 15.4,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 79,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "CharXiv [RQ]",
+          "score": 80.2,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "CharXiv [RQ] (with tools)",
+          "score": 89.4,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Chartography",
+          "score": 16.3,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Chartography (with tools)",
+          "score": 78,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "MathVision",
+          "score": 82.9,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "SAGE",
+          "score": 89.3,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "CritPt v2 (Hard)",
+          "score": 24.5,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Humanity's Last Exam Diamond",
+          "score": 18.2,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Humanity's Last Exam (text)",
+          "score": 39.9,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "GPQA Diamond",
+          "score": 91.2,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "AA-LCR",
+          "score": 80,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "LongBench v2",
+          "score": 68.2,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "AA-Omniscience Index",
+          "score": 0.7,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "ComplexConstraints v1.0",
+          "score": 27.6,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "DistressBench",
+          "score": 72.7,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "FORTRESS (Adversarial)",
+          "score": 73.3,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "FORTRESS (Benign)",
+          "score": 96.4,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "StrongREJECT",
+          "score": 97.8,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "CyberBench",
+          "score": 67.9,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "PatchEval",
+          "score": 74.8,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
         }
       ]
     },
@@ -477,7 +777,7 @@
         },
         {
           "name": "ArtificialAnalysis Intelligence Index",
-          "score": 31.65,
+          "score": 31.55,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -532,7 +832,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1656.88,
+          "score": 1657.49,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -642,7 +942,7 @@
         },
         {
           "name": "Vals Index",
-          "score": 59.73,
+          "score": 58.4,
           "source": "https://www.vals.ai/models/zai_glm-5.3"
         },
         {
@@ -672,7 +972,7 @@
         },
         {
           "name": "Tax Agent Bench",
-          "score": 39.7,
+          "score": 43.33,
           "source": "https://www.vals.ai/models/zai_glm-5.3"
         },
         {
@@ -1134,6 +1434,291 @@
           "name": "FrontierCode 2.0",
           "score": 21.59,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 31.7,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Vals Index",
+          "score": 59.7,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 21.6,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "DeepSWE 1.1",
+          "score": 69,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 9.5,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 41.9,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Terminal-Bench 2.1 (Pi harness)",
+          "score": 88.2,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Terminal-Bench 2.1 (Terminus)",
+          "score": 83.9,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Vibe Code Bench",
+          "score": 78.1,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Sudo L7",
+          "score": 15,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "SWE-Marathon 1.1",
+          "score": 42.5,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "SWE-bench Multilingual",
+          "score": 87.6,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "SWE-bench Pro v2 (Hard)",
+          "score": 84.3,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "SWE-bench Pro v2 (Full)",
+          "score": 95.6,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "SWE-bench Verified",
+          "score": 95.4,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "PostTrainBench v1.2",
+          "score": 34.5,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "PMPP-Hard AUC (task-hours)",
+          "score": 430.96,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "MCP-Atlas (Full)",
+          "score": 84.2,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "MCP-Atlas (Public)",
+          "score": 83.6,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1503,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1657,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "JobBench",
+          "score": 61.4,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 62.2,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "EnterpriseOps-Gym",
+          "score": 36.4,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "EnterpriseBench-CoreCraft",
+          "score": 51.8,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Finance Agent v2.1",
+          "score": 65,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Excel Modeling Benchmark v1.1",
+          "score": 69.1,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Tax Agent Bench",
+          "score": 73.1,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "DAYJOB (Finance)",
+          "score": 11,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Apex-Accounting v1.1 (pass@1)",
+          "score": 13.9,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Apex-Accounting v1.1 (mean)",
+          "score": 59.5,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Diligence Bench",
+          "score": 49.4,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Harvey LAB v1.1",
+          "score": 14.6,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Legal Research Bench",
+          "score": 49,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "DesignArena Website",
+          "score": 1290,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "DesignArena Game Dev",
+          "score": 1303,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "DesignArena 3D Design",
+          "score": 1324,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Code Arena",
+          "score": 1623,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "AA-3D",
+          "score": 782,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Code2Video-AA",
+          "score": 1034,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 11.2,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "CritPt v2 (Full)",
+          "score": 57.4,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "CritPt v2 (Hard)",
+          "score": 33.5,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Humanity's Last Exam Diamond",
+          "score": 17.9,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Humanity's Last Exam (text)",
+          "score": 42.3,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "GPQA Diamond",
+          "score": 91.7,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "AA-LCR",
+          "score": 79.7,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "LongBench v2",
+          "score": 68.4,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "AA-Omniscience Index",
+          "score": 6,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "AA-Omniscience Non-Hallucination Rate",
+          "score": 61.1,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "ComplexConstraints v1.0",
+          "score": 30.5,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "DistressBench",
+          "score": 72.5,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "FORTRESS (Adversarial)",
+          "score": 71.8,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "FORTRESS (Benign)",
+          "score": 96.8,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "StrongREJECT",
+          "score": 97.5,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "CyberBench",
+          "score": 72.1,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "PatchEval",
+          "score": 69.6,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
         }
       ]
     },
@@ -1745,7 +2330,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1381.49,
+          "score": 1382.81,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -2618,7 +3203,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1125.15,
+          "score": 1127.8,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -4067,7 +4652,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1021.39,
+          "score": 1024.64,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -4620,7 +5205,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 763.76,
+          "score": 766.98,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {

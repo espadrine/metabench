@@ -74,7 +74,7 @@
         },
         {
           "name": "ArtificialAnalysis Intelligence Index",
-          "score": 35.34,
+          "score": 35.37,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -104,7 +104,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1718.42,
+          "score": 1719.13,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -129,7 +129,7 @@
         },
         {
           "name": "Vals Index",
-          "score": 58.56,
+          "score": 56.53,
           "source": "https://www.vals.ai/models/grok_grok-4.7"
         },
         {
@@ -159,7 +159,7 @@
         },
         {
           "name": "Tax Agent Bench",
-          "score": 34.2,
+          "score": 35.75,
           "source": "https://www.vals.ai/models/grok_grok-4.7"
         },
         {
@@ -179,7 +179,7 @@
         },
         {
           "name": "Terminal-Bench-Science 0.1",
-          "score": 10,
+          "score": 11.43,
           "source": "https://www.vals.ai/models/grok_grok-4.7"
         },
         {
@@ -264,7 +264,7 @@
         },
         {
           "name": "FrontierCode 2.0",
-          "score": 28.66,
+          "score": 28.88,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         }
       ]
@@ -413,7 +413,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1626,
+          "score": 1630.48,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -513,7 +513,7 @@
         },
         {
           "name": "Tax Agent Bench",
-          "score": 33.14,
+          "score": 33.66,
           "source": "https://www.vals.ai/models/grok_grok-4.6"
         },
         {
@@ -548,7 +548,7 @@
         },
         {
           "name": "Terminal-Bench-Science 0.1",
-          "score": 11.43,
+          "score": 12.86,
           "source": "https://www.vals.ai/models/grok_grok-4.6"
         },
         {
@@ -892,7 +892,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1389.32,
+          "score": 1391.1,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -1253,7 +1253,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 945.75,
+          "score": 948.65,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -1517,7 +1517,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 948.91,
+          "score": 951.5,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {

@@ -470,10 +470,11 @@ function findModel(aaModelName, models) {
 }
 
 const modelNameFromAA = {
-  "Nemotron 3 Super 120B A12B (Reasoning)": "Nemotron 3 Super",
-  "Nanbeige4.1-3B": "Nanbeige4.1-3B",
   // AABench name: Our data name
   // Append the latest at the top.
+  "Inkling 2 Small": "Inkling 2 Small",
+  "Nemotron 3 Super 120B A12B (Reasoning)": "Nemotron 3 Super",
+  "Nanbeige4.1-3B": "Nanbeige4.1-3B",
   "NVIDIA Nemotron 3 Nano 30B A3B (Reasoning)": "Nemotron 3 Nano 30B A3B",
   "Nanbeige4.3-33B": "Nanbeige 4.3 33B",
   "Mistral Large 4 (High)": "Mistral Large 4",
@@ -542,7 +543,7 @@ const modelNameFromAA = {
   "Claude Fable 5.1 (Max, Default Fallback)": "Claude Fable 5.1",
   "Muse Spark 1.3 (Max)": "Muse Spark 1.3",
   "Qwen3.8-Flash-Next": "Qwen3.8-Flash-Next",
-  "GLM-5.3-Flash": "GLM-5.3-Flash",
+  "GLM-5.3-Flash (Max)": "GLM-5.3-Flash",
   "DeepSeek V4 Flash Vision (Max)": "DeepSeek-V4-Vision-Exp",
   "LFM2.5-2.6B": "LFM2.5-2.6B",
   "GLM-5.3 (Max)": "GLM-5.3",

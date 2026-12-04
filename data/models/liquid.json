@@ -586,6 +586,26 @@
           "name": "MM-ToolSandbox (partial credit)",
           "score": 42.5,
           "source": "https://huggingface.co/LiquidAI/LFM3-VL-2B"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 1.71,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 47.46,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 0.19,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 40872.14,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         }
       ]
     },
@@ -1095,6 +1115,21 @@
           "name": "RULER 128K",
           "score": 65.56,
           "source": "https://huggingface.co/LiquidAI/LFM3-1.7B"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 5.99,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 7.04,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 97633.6,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         }
       ]
     },
@@ -1363,7 +1398,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": -0.53,
+          "score": 2.2,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {

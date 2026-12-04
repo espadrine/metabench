@@ -58,7 +58,7 @@
         },
         {
           "name": "ArtificialAnalysis Intelligence Index",
-          "score": 9.91,
+          "score": 3.37,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -113,7 +113,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 318.62,
+          "score": 321.34,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -128,12 +128,17 @@
         },
         {
           "name": "AA Output Tokens per Task",
-          "score": 18355.29,
+          "score": 30070.53,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
           "name": "Terminal-Bench 4.0",
           "score": 0.51,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 0.19,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         }
       ]
@@ -292,7 +297,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 521.85,
+          "score": 524.57,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {

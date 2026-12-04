@@ -350,7 +350,7 @@
         },
         {
           "name": "ArtificialAnalysis Intelligence Index",
-          "score": 39.82,
+          "score": 28.47,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -395,7 +395,7 @@
         },
         {
           "name": "MMMU-Pro",
-          "score": 79.77,
+          "score": 78.61,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -410,7 +410,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1635.78,
+          "score": 1640.2,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -420,12 +420,22 @@
         },
         {
           "name": "AA Output Tokens per Task",
-          "score": 107884.7,
+          "score": 147911.43,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
           "name": "Terminal-Bench 4.0",
           "score": 25.25,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 7.14,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 27.14,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         }
       ]
@@ -760,7 +770,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1426.73,
+          "score": 1430.36,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -775,7 +785,7 @@
         },
         {
           "name": "AA Output Tokens per Task",
-          "score": 109802.13,
+          "score": 110016.22,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -1200,7 +1210,7 @@
         },
         {
           "name": "ArtificialAnalysis Intelligence Index",
-          "score": 17.48,
+          "score": 17.5,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -1255,7 +1265,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1388.62,
+          "score": 1393.6,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -1265,7 +1275,7 @@
         },
         {
           "name": "AA Output Tokens per Task",
-          "score": 86407.34,
+          "score": 88430.6,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -1280,7 +1290,7 @@
         },
         {
           "name": "FrontierCode 2.0",
-          "score": 11.5,
+          "score": 11.29,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         }
       ]
@@ -1375,7 +1385,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1370.26,
+          "score": 1369.34,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -1500,7 +1510,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1082.06,
+          "score": 1084.85,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -1925,7 +1935,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1611.45,
+          "score": 1615.32,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -2020,7 +2030,7 @@
         },
         {
           "name": "Terminal-Bench-Science 0.1",
-          "score": 12.86,
+          "score": 14.29,
           "source": "https://www.vals.ai/models/alibaba_qwen3.8-max"
         },
         {
@@ -2845,7 +2855,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 774.8,
+          "score": 777.47,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -3430,7 +3440,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1135.46,
+          "score": 1137.42,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -4110,7 +4120,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 992.98,
+          "score": 995.63,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -4780,7 +4790,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 899.46,
+          "score": 901.86,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -6100,7 +6110,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 996.87,
+          "score": 999.68,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -9386,7 +9396,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 800.64,
+          "score": 803.5,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -9623,7 +9633,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 521.41,
+          "score": 524.09,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -11178,7 +11188,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 135.54,
+          "score": 138.3,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -12743,7 +12753,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": -17.25,
+          "score": -14.52,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
