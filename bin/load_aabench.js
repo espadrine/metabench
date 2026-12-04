@@ -472,6 +472,9 @@ function findModel(aaModelName, models) {
 const modelNameFromAA = {
   // AABench name: Our data name
   // Append the latest at the top.
+  "Gemini 4 Carbon (High)": "Gemini 4 Carbon",
+  "Gemini 4 Carbon (Medium)": "Gemini 4 Carbon medium",
+  "Gemini 4 Carbon (Low)": "Gemini 4 Carbon low",
   "Inkling 2 Small": "Inkling 2 Small",
   "Nemotron 3 Super 120B A12B (Reasoning)": "Nemotron 3 Super",
   "Nanbeige4.1-3B": "Nanbeige4.1-3B",
