@@ -1,6 +1,208 @@
 {
   "models": [
     {
+      "name": "Muse Ember",
+      "company": "Meta",
+      "url": "https://research.meta.ai/blog/muse-ember",
+      "release_date": "2026-11-09",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 0.3,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "Output cost",
+          "score": 1.5,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 37.8,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "Agents' Last Exam v1.1",
+          "score": 61.6,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "Personal Superintelligence Index",
+          "score": 46.8,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 40.9,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "ArtificialAnalysis Coding Agent Index",
+          "score": 46,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 27.2,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 22.8,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "OSWorld 2.1",
+          "score": 69.5,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "OSWorld 2.1 (strict pass rate)",
+          "score": 33.8,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "PerceptionBench (with tools)",
+          "score": 80.6,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 36,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 36.09,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 40.91,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 20,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 26.97,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 68.08,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 84481.67,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Harvey LAB (Vals)",
+          "score": 25,
+          "source": "https://www.vals.ai/models/meta_muse-ember"
+        },
+        {
+          "name": "Legal Research Bench",
+          "score": 49.04,
+          "source": "https://www.vals.ai/models/meta_muse-ember"
+        },
+        {
+          "name": "Tax Agent Bench",
+          "score": 38.23,
+          "source": "https://www.vals.ai/models/meta_muse-ember"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 39.39,
+          "source": "https://www.vals.ai/models/meta_muse-ember"
+        },
+        {
+          "name": "Vals Index",
+          "score": 58.07,
+          "source": "https://www.vals.ai/models/meta_muse-ember"
+        }
+      ]
+    },
+    {
+      "name": "Muse Ember xhigh",
+      "company": "Meta",
+      "url": "https://research.meta.ai/blog/muse-ember",
+      "release_date": "2026-11-09",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 0.3,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "Output cost",
+          "score": 1.5,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 34.17,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 35.35,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 17.62,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 21.97,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 66.71,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 72364.87,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        }
+      ]
+    },
+    {
       "name": "Muse Spark Open",
       "company": "Meta",
       "url": "https://research.meta.ai/blog/muse-spark-open",
@@ -1554,6 +1756,11 @@
           "name": "FrontierCode 2.0",
           "score": 23.11,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 37,
+          "source": "https://research.meta.ai/blog/muse-ember"
         }
       ]
     },

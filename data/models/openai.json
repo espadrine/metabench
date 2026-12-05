@@ -2805,6 +2805,46 @@
           "name": "CyberBench",
           "score": 76.3,
           "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 20.2,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "Agents' Last Exam v1.1",
+          "score": 57.1,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "Personal Superintelligence Index",
+          "score": 37,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "ArtificialAnalysis Coding Agent Index",
+          "score": 31,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "OSWorld 2.1",
+          "score": 50.5,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "OSWorld 2.1 (strict pass rate)",
+          "score": 17,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "PerceptionBench (with tools)",
+          "score": 62.8,
+          "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 28,
+          "source": "https://research.meta.ai/blog/muse-ember"
         }
       ]
     },

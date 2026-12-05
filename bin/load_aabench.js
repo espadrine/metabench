@@ -472,6 +472,8 @@ function findModel(aaModelName, models) {
 const modelNameFromAA = {
   // AABench name: Our data name
   // Append the latest at the top.
+  "Muse Ember (Max)": "Muse Ember",
+  "Muse Ember (Xhigh)": "Muse Ember xhigh",
   "Gemini 4 Carbon (High)": "Gemini 4 Carbon",
   "Gemini 4 Carbon (Medium)": "Gemini 4 Carbon medium",
   "Gemini 4 Carbon (Low)": "Gemini 4 Carbon low",
