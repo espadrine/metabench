@@ -4517,6 +4517,31 @@
           "name": "FrontierCode 2.0",
           "score": 42.37,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 42.8,
+          "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        },
+        {
+          "name": "OSWorld 2.1",
+          "score": 79.5,
+          "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        },
+        {
+          "name": "RoboDojo Sim",
+          "score": 29.8,
+          "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        },
+        {
+          "name": "AA-Briefcase v1.1 (rubric)",
+          "score": 52,
+          "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        },
+        {
+          "name": "Remote Labor Index",
+          "score": 20.8,
+          "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
         }
       ]
     },

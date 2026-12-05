@@ -494,6 +494,7 @@ const benchNameFromVals = {
 // When no entry exists, the provider prefix and a trailing date are stripped
 // from the key, and the remainder is compared against our model names.
 const modelNameFromVals = {
+  "anthropic/claude-fable-5-2": "Claude Fable 5.2",
   "meta/muse-ember": "Muse Ember",
   "google/gemini-4-carbon::high": "Gemini 4 Carbon",
   "google/gemini-4-carbon::low": "Gemini 4 Carbon low",
