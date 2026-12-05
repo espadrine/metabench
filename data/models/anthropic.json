@@ -1924,6 +1924,41 @@
           "name": "Sandbox escape (Internal)",
           "score": 5.1,
           "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        },
+        {
+          "name": "SWE-sweep",
+          "score": 3.1,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 63.9,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "Agents' Last Exam v1.1",
+          "score": 60.4,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 71.8,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "VendingBench 2",
+          "score": 11165,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "Multimodal Knowledge Agent (MKA)",
+          "score": 52,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "Humanity's Last Exam Diamond",
+          "score": 53.3,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
         }
       ]
     },

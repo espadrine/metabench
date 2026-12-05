@@ -146,6 +146,41 @@
           "name": "FrontierCode 2.0",
           "score": 42.08,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "SWE-sweep",
+          "score": 5.8,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "Agents' Last Exam v1.1",
+          "score": 69.8,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 60.2,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "VendingBench 2",
+          "score": 9107,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "Multimodal Knowledge Agent (MKA)",
+          "score": 43.8,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "Chartography",
+          "score": 63.2,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "Humanity's Last Exam Diamond",
+          "score": 47.3,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
         }
       ]
     },

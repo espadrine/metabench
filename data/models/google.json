@@ -1,6 +1,355 @@
 {
   "models": [
     {
+      "name": "Gemini 4 Hydrogen",
+      "company": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+      "release_date": "2026-11-12",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 1.5,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        },
+        {
+          "name": "Output cost",
+          "score": 7.5,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 51,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        },
+        {
+          "name": "SWE-sweep",
+          "score": 13.5,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 57,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "Agents' Last Exam v1.1",
+          "score": 71.6,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 76.1,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "VendingBench 2",
+          "score": 14549,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "OSWorld 2.1",
+          "score": 77.6,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "Multimodal Knowledge Agent (MKA)",
+          "score": 53.4,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "Chartography",
+          "score": 66.6,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 51.4,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "Humanity's Last Exam Diamond",
+          "score": 58.8,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "Tax Agent Bench",
+          "score": 52.3,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        },
+        {
+          "name": "Legal Research Bench",
+          "score": 55.8,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        },
+        {
+          "name": "Agent honesty evaluation (Internal)",
+          "score": 94,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        },
+        {
+          "name": "Chain-of-thought legibility (Internal)",
+          "score": 99.9,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 50.99,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 54.04,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 41.43,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 36.33,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 74.44,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 84978.4,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Harvey LAB (Vals)",
+          "score": 11.25,
+          "source": "https://www.vals.ai/models/google_gemini-4-hydrogen"
+        },
+        {
+          "name": "Legal Research Bench",
+          "score": 53.85,
+          "source": "https://www.vals.ai/models/google_gemini-4-hydrogen"
+        },
+        {
+          "name": "Tax Agent Bench",
+          "score": 52.31,
+          "source": "https://www.vals.ai/models/google_gemini-4-hydrogen"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 54.04,
+          "source": "https://www.vals.ai/models/google_gemini-4-hydrogen"
+        },
+        {
+          "name": "Vals Index",
+          "score": 67.07,
+          "source": "https://www.vals.ai/models/google_gemini-4-hydrogen"
+        }
+      ]
+    },
+    {
+      "name": "Gemini 4 Hydrogen xhigh",
+      "company": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+      "release_date": "2026-11-12",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 1.5,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        },
+        {
+          "name": "Output cost",
+          "score": 7.5,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 54,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 54.07,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 53.54,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 49.52,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 38.96,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 76.14,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 154405.61,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        }
+      ]
+    },
+    {
+      "name": "Gemini 4 Hydrogen medium",
+      "company": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+      "release_date": "2026-11-12",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 1.5,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        },
+        {
+          "name": "Output cost",
+          "score": 7.5,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 41.13,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 29.29,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 15.24,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 31.52,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 72.01,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 39352.77,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        }
+      ]
+    },
+    {
+      "name": "Gemini 4 Hydrogen low",
+      "company": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+      "release_date": "2026-11-12",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 1.5,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        },
+        {
+          "name": "Output cost",
+          "score": 7.5,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 26.89,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 6.57,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 2.38,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 9.29,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 60.51,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 14073.82,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        }
+      ]
+    },
+    {
       "name": "Gemini 4 Carbon",
       "company": "Google",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
@@ -1469,6 +1818,11 @@
           "name": "CyberBench",
           "score": 43.8,
           "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 18.2,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
         }
       ]
     },

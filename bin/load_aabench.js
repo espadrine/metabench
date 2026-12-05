@@ -472,6 +472,10 @@ function findModel(aaModelName, models) {
 const modelNameFromAA = {
   // AABench name: Our data name
   // Append the latest at the top.
+  "Gemini 4 Hydrogen (High)": "Gemini 4 Hydrogen",
+  "Gemini 4 Hydrogen (Xhigh)": "Gemini 4 Hydrogen xhigh",
+  "Gemini 4 Hydrogen (Medium)": "Gemini 4 Hydrogen medium",
+  "Gemini 4 Hydrogen (Low)": "Gemini 4 Hydrogen low",
   "Claude Fable 5.2 (Max, Default Fallback)": "Claude Fable 5.2",
   "Muse Ember (Max)": "Muse Ember",
   "Muse Ember (Xhigh)": "Muse Ember xhigh",
