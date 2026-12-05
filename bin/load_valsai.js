@@ -494,6 +494,10 @@ const benchNameFromVals = {
 // When no entry exists, the provider prefix and a trailing date are stripped
 // from the key, and the remainder is compared against our model names.
 const modelNameFromVals = {
+  "openai/gpt-6.2-astra::max": "GPT-6.2 Astra",
+  "openai/gpt-6.2-astra::low": "GPT-6.2 Astra low",
+  "openai/gpt-6.2-astra": "GPT-6.2 Astra",
+  "openai/gpt-6.2-sol": "GPT-6.2 Sol",
   "google/gemini-4-hydrogen::high": "Gemini 4 Hydrogen",
   "google/gemini-4-hydrogen::low": "Gemini 4 Hydrogen low",
   "google/gemini-4-hydrogen": "Gemini 4 Hydrogen",

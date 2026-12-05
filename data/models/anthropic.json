@@ -206,6 +206,31 @@
           "name": "ProofBench",
           "score": 100,
           "source": "https://www.vals.ai/models/anthropic_claude-fable-5-2"
+        },
+        {
+          "name": "Agents' Last Exam v1.1",
+          "score": 72.8,
+          "source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+        },
+        {
+          "name": "Vals Science Index",
+          "score": 63.7,
+          "source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+        },
+        {
+          "name": "Harvey LAB-AA",
+          "score": 7.2,
+          "source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 64.6,
+          "source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+        },
+        {
+          "name": "AA-3D",
+          "score": 1271,
+          "source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
         }
       ]
     },
@@ -3369,6 +3394,11 @@
           "name": "Sandbox escape (Internal)",
           "score": 3.3,
           "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 45.5,
+          "source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
         }
       ]
     },

@@ -567,6 +567,11 @@
           "name": "AA-Briefcase v1.1",
           "score": 1611,
           "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        },
+        {
+          "name": "GDPval v2 (Internal)",
+          "score": 48.8,
+          "source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
         }
       ]
     },
