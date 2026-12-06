@@ -472,6 +472,8 @@ function findModel(aaModelName, models) {
 const modelNameFromAA = {
   // AABench name: Our data name
   // Append the latest at the top.
+  "Hy3": "Hy3",
+  "Tencent Hy4": "Hy4",
   "Qwen4 Max": "Qwen4-Max",
   "Qwen4 35B A3B (Xhigh)": "Qwen4-35B-A3B xhigh",
   "MiniMax-M4": "MiniMax M4",

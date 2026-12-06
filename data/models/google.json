@@ -11095,6 +11095,126 @@
           "name": "Terminal-Bench 4.0",
           "score": 4.04,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 74,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "WideSearch",
+          "score": 71.7,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "DeepSearchQA",
+          "score": 90.4,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "MCP-Atlas (Public)",
+          "score": 78.2,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "Claw-Eval (pass^3)",
+          "score": 50,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "WildClawBench",
+          "score": 46.2,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "E-Bench (internal)",
+          "score": 42.6,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "Hy-FinModelBench (internal)",
+          "score": 54.6,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "Humanity's Last Exam (text) (with tools)",
+          "score": 51.4,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "Hy-Euler pro (with tools, internal)",
+          "score": 54.6,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "Humanity's Last Exam (text)",
+          "score": 45,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "FrontierScience Research",
+          "score": 16.7,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "FrontierScience Olympiad",
+          "score": 79,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "USAMO 2026",
+          "score": 61.3,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "MathArena Apex",
+          "score": 60.9,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "HorizonMath (pass@12)",
+          "score": 7.1,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "Hy-Math (internal)",
+          "score": 63.3,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "PHYBench",
+          "score": 82,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "CMT-Benchmark",
+          "score": 47,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "IMOAnswerBench",
+          "score": 81,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "SuperChem",
+          "score": 69.2,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "CL-Bench",
+          "score": 21.3,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "CL-Bench life",
+          "score": 16.5,
+          "source": "https://huggingface.co/tencent/Hy3"
+        },
+        {
+          "name": "AA-LCR",
+          "score": 74.6,
+          "source": "https://huggingface.co/tencent/Hy3"
         }
       ]
     },

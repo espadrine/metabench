@@ -494,6 +494,7 @@ const benchNameFromVals = {
 // When no entry exists, the provider prefix and a trailing date are stripped
 // from the key, and the remainder is compared against our model names.
 const modelNameFromVals = {
+  "tencent/hy4": "Hy4",
   "alibaba/qwen4-max": "Qwen4-Max",
   "minimax/MiniMax-M4": "MiniMax M4",
   "amazon/ergo-1.0": "Amazon Ergo",
