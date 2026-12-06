@@ -709,6 +709,76 @@
           "name": "Vals Index",
           "score": 65.07,
           "source": "https://www.vals.ai/models/openai_gpt-6.2-sol"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 57,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Vals Index",
+          "score": 66.1,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 61.5,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "SWE-sweep",
+          "score": 8.3,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "SWE-sweep (mini-SWE harness)",
+          "score": 11.6,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 41.3,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "RiemannBench",
+          "score": 80,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Humanity's Last Exam Diamond",
+          "score": 64,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Multimodal Knowledge Agent (MKA)",
+          "score": 52.7,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Chartography",
+          "score": 75.1,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "LVBench",
+          "score": 87.6,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Graphwalks bfs 256k-1M",
+          "score": 80.1,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "CWE-Bench v2",
+          "score": 66,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "SEC-bench Pro",
+          "score": 88.3,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
         }
       ]
     },

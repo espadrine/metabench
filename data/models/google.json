@@ -1,6 +1,430 @@
 {
   "models": [
     {
+      "name": "Gemini 4 Neon",
+      "company": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "release_date": "2026-11-18",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 3,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "Output cost",
+          "score": 15,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 61,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Vals Index",
+          "score": 70.9,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "CursorBench 4.1",
+          "score": 65.4,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 65.2,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 46.2,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "SWE-sweep",
+          "score": 39,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "SWE-sweep (mini-SWE harness)",
+          "score": 12.8,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 56.3,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Agents' Last Exam v1.1",
+          "score": 75.8,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "RiemannBench",
+          "score": 84,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 70.5,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Humanity's Last Exam Diamond",
+          "score": 71.3,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Multimodal Knowledge Agent (MKA)",
+          "score": 56.5,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Chartography",
+          "score": 73.5,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "LVBench",
+          "score": 89,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Graphwalks bfs 256k-1M",
+          "score": 95.2,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "CWE-Bench v2",
+          "score": 70.7,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "SEC-bench Pro",
+          "score": 90.5,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "WebExploitBench v1.2",
+          "score": 51.3,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "VendingBench 2",
+          "score": 16843,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "Agent Arena Index",
+          "score": 1336,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "ArtificialAnalysis Coding Agent Index",
+          "score": 58.6,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "AutoBaxBench (hard)",
+          "score": 76,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "Gray Swan IPI (Attack Success Rate)",
+          "score": 0,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "Agent honesty evaluation (Internal)",
+          "score": 99.2,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "Coding cheating evaluation (Internal)",
+          "score": 2.45,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "Agentic safety suite (Internal)",
+          "score": 0.09,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 59.82,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 61.62,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 65.71,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 43.28,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 79.24,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 90187.77,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "BioMystery Bench",
+          "score": 80,
+          "source": "https://www.vals.ai/models/google_cobalt-c-high-1p00"
+        },
+        {
+          "name": "Harvey LAB (Vals)",
+          "score": 19.58,
+          "source": "https://www.vals.ai/models/google_cobalt-c-high-1p00"
+        },
+        {
+          "name": "Legal Research Bench",
+          "score": 56.25,
+          "source": "https://www.vals.ai/models/google_cobalt-c-high-1p00"
+        },
+        {
+          "name": "MysteryMechanism",
+          "score": 45.05,
+          "source": "https://www.vals.ai/models/google_cobalt-c-high-1p00"
+        },
+        {
+          "name": "Tax Agent Bench",
+          "score": 54.89,
+          "source": "https://www.vals.ai/models/google_cobalt-c-high-1p00"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 61.62,
+          "source": "https://www.vals.ai/models/google_cobalt-c-high-1p00"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 68.57,
+          "source": "https://www.vals.ai/models/google_cobalt-c-high-1p00"
+        },
+        {
+          "name": "Vals Index",
+          "score": 69.23,
+          "source": "https://www.vals.ai/models/google_cobalt-c-high-1p00"
+        }
+      ]
+    },
+    {
+      "name": "Gemini 4 Neon xhigh",
+      "company": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "release_date": "2026-11-18",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 3,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "Output cost",
+          "score": 15,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 61,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 61.55,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 63.64,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 70,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 44.41,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 79.34,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 141630.83,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        }
+      ]
+    },
+    {
+      "name": "Gemini 4 Neon medium",
+      "company": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "release_date": "2026-11-18",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 3,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "Output cost",
+          "score": 15,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 54.91,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 54.55,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 54.76,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 36.93,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 77.81,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 50000.36,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        }
+      ]
+    },
+    {
+      "name": "Gemini 4 Neon low",
+      "company": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "release_date": "2026-11-18",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 3,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "Output cost",
+          "score": 15,
+          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 44.08,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 32.83,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 27.14,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 26.95,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 75.99,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 21725.83,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        }
+      ]
+    },
+    {
       "name": "Gemini 4 Hydrogen",
       "company": "Google",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",

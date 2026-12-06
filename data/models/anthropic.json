@@ -3399,6 +3399,71 @@
           "name": "FrontierCode 2.0",
           "score": 45.5,
           "source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 59,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Vals Index",
+          "score": 70.1,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "CursorBench 4.1",
+          "score": 58.1,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 65.8,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 47.3,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "SWE-sweep",
+          "score": 10.1,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "SWE-sweep (mini-SWE harness)",
+          "score": 3.6,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "RiemannBench",
+          "score": 80,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Humanity's Last Exam Diamond",
+          "score": 67.9,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Multimodal Knowledge Agent (MKA)",
+          "score": 53,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "Chartography",
+          "score": 66.3,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "CWE-Bench v2",
+          "score": 67.1,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "WebExploitBench v1.2",
+          "score": 37.1,
+          "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
         }
       ]
     },

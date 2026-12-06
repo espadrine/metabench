@@ -472,6 +472,10 @@ function findModel(aaModelName, models) {
 const modelNameFromAA = {
   // AABench name: Our data name
   // Append the latest at the top.
+  "Gemini 4 Neon (High)": "Gemini 4 Neon",
+  "Gemini 4 Neon (Xhigh)": "Gemini 4 Neon xhigh",
+  "Gemini 4 Neon (Medium)": "Gemini 4 Neon medium",
+  "Gemini 4 Neon (Low)": "Gemini 4 Neon low",
   "GPT-6.2 Astra (Max)": "GPT-6.2 Astra",
   "GPT-6.2 Astra (Xhigh)": "GPT-6.2 Astra xhigh",
   "GPT-6.2 Astra (High)": "GPT-6.2 Astra high",
