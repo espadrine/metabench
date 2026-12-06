@@ -1,6 +1,64 @@
 {
   "models": [
     {
+      "name": "Recursive Flint 1.1",
+      "company": "Other",
+      "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+      "release_date": "2026-12-02",
+      "capabilities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Size",
+          "score": 39.8,
+          "source": "https://huggingface.co/RecursiveSI/flint-v1.1"
+        },
+        {
+          "name": "Active parameters",
+          "score": 2.5,
+          "source": "https://huggingface.co/RecursiveSI/flint-v1.1"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 64.5,
+          "source": "https://huggingface.co/RecursiveSI/flint-v1.1"
+        },
+        {
+          "name": "SWE-bench Pro v2 (Full)",
+          "score": 91.5,
+          "source": "https://huggingface.co/RecursiveSI/flint-v1.1"
+        },
+        {
+          "name": "SWE-bench Verified",
+          "score": 76.6,
+          "source": "https://huggingface.co/RecursiveSI/flint-v1.1"
+        },
+        {
+          "name": "MCP-Atlas (filtered)",
+          "score": 66.8,
+          "source": "https://huggingface.co/RecursiveSI/flint-v1.1"
+        },
+        {
+          "name": "WideSearch",
+          "score": 66.6,
+          "source": "https://huggingface.co/RecursiveSI/flint-v1.1"
+        },
+        {
+          "name": "IFEval",
+          "score": 96.2,
+          "source": "https://huggingface.co/RecursiveSI/flint-v1.1"
+        }
+      ]
+    },
+    {
       "name": "Amazon Ergo",
       "company": "Other",
       "url": "https://www.aboutamazon.com/amazon-ergo",
