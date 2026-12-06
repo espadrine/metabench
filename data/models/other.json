@@ -1,6 +1,175 @@
 {
   "models": [
     {
+      "name": "LongCat 2.5",
+      "company": "Other",
+      "url": "https://longcat.ai/blog/longcat-2.5/",
+      "release_date": "2026-11-02",
+      "capabilities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Size",
+          "score": 1600,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "Active parameters",
+          "score": 48,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 88.4,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 38.5,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "ProgramBench (Almost Solved)",
+          "score": 25.5,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "DeepSWE 1.1",
+          "score": 64.6,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "PaperBench",
+          "score": 82.1,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "SWE-Atlas-QnA",
+          "score": 58.3,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "SWE-Atlas-Refactoring",
+          "score": 55.2,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "SWE Atlas-Test Writing",
+          "score": 47.8,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "NL2Repo",
+          "score": 60.5,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "BrowseComp",
+          "score": 91.9,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 51.8,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "Humanity's Last Exam (with tools)",
+          "score": 63.1,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "Agents' Last Exam v1.1",
+          "score": 38.5,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "ResearchRubrics",
+          "score": 81.0,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "MCP-Atlas",
+          "score": 83.1,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "JobBench",
+          "score": 65.4,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "SkillsBench",
+          "score": 63.3,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "GDPval-AA",
+          "score": 84.8,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "FrontierScience Research",
+          "score": 77.0,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "SpreadSheetBench",
+          "score": 34.9,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "FinSearchComp-T3",
+          "score": 63.4,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "Claw-Eval (pass^3)",
+          "score": 78.3,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "3DCodeBench",
+          "score": 55.4,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "Vision2Web",
+          "score": 78.6,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "CharXiv [RQ] (with tools)",
+          "score": 90.2,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "MathVision (with tools)",
+          "score": 96.5,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "VideoMME",
+          "score": 85.2,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "PosterBench",
+          "score": 77.4,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        }
+      ]
+    },
+    {
       "name": "Ripple-65B Preview",
       "company": "Other",
       "url": "https://www.ricursive.com/ripple",

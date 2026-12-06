@@ -907,11 +907,6 @@
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
-          "name": "DeepSWE 1.1",
-          "score": 74.2,
-          "source": "https://mimo.xiaomi.com/mimo-v2-6"
-        },
-        {
           "name": "ProgramBench",
           "score": 20.3,
           "source": "https://mimo.xiaomi.com/mimo-v2-6"
@@ -922,28 +917,8 @@
           "source": "https://mimo.xiaomi.com/mimo-v2-6"
         },
         {
-          "name": "GDPval-AA",
-          "score": 1600,
-          "source": "https://mimo.xiaomi.com/mimo-v2-6"
-        },
-        {
-          "name": "AutomationBench",
-          "score": 54.8,
-          "source": "https://mimo.xiaomi.com/mimo-v2-6"
-        },
-        {
-          "name": "Agents' Last Exam",
-          "score": 31.8,
-          "source": "https://mimo.xiaomi.com/mimo-v2-6"
-        },
-        {
           "name": "Terminal-Bench 4.0",
           "score": 26.8,
-          "source": "https://mimo.xiaomi.com/mimo-v2-6"
-        },
-        {
-          "name": "Terminal-Bench 2.1",
-          "score": 90.6,
           "source": "https://mimo.xiaomi.com/mimo-v2-6"
         },
         {
@@ -954,21 +929,6 @@
         {
           "name": "MiMo Visual Coding",
           "score": 70.6,
-          "source": "https://mimo.xiaomi.com/mimo-v2-6"
-        },
-        {
-          "name": "CyberGym",
-          "score": 88.1,
-          "source": "https://mimo.xiaomi.com/mimo-v2-6"
-        },
-        {
-          "name": "ExploitGym",
-          "score": 15.3,
-          "source": "https://mimo.xiaomi.com/mimo-v2-6"
-        },
-        {
-          "name": "SEC-bench Pro",
-          "score": 62.8,
           "source": "https://mimo.xiaomi.com/mimo-v2-6"
         },
         {
@@ -1112,69 +1072,14 @@
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
-          "name": "Humanity's Last Exam",
-          "score": 36.8,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
           "name": "Humanity's Last Exam (text)",
           "score": 39.1,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "Terminal-Bench 4.0",
-          "score": 31.2,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "DeepSWE 1.1",
-          "score": 74.2,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "ProgramBench (Almost Solved)",
-          "score": 20.3,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "NL2Repo",
-          "score": 65.4,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "AutomationBench",
-          "score": 54.8,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "Agents' Last Exam",
-          "score": 31.8,
           "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
         },
         {
           "name": "Apex Bench v1.1",
           "score": 64.6,
           "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "Chartography (with tools)",
-          "score": 78.9,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "BabyVision (with tools)",
-          "score": 89.6,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "ZeroBench (with tools)",
-          "score": 49,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "AutomationBench",
-          "score": 54.8,
-          "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
         },
         {
           "name": "BankerToolBench",
@@ -1184,11 +1089,6 @@
         {
           "name": "GDP.pdf",
           "score": 12.8,
-          "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
-        },
-        {
-          "name": "Terminal-Bench 4.0",
-          "score": 31.2,
           "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
         },
         {
@@ -1202,23 +1102,8 @@
           "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
         },
         {
-          "name": "DeepSWE 1.1",
-          "score": 74.2,
-          "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
-        },
-        {
-          "name": "NL2Repo",
-          "score": 65.4,
-          "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
-        },
-        {
           "name": "SWE-Refactor",
           "score": 11.8,
-          "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
-        },
-        {
-          "name": "BabyVision (with tools)",
-          "score": 89.6,
           "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
         },
         {
@@ -1245,6 +1130,86 @@
           "name": "Terminal-Bench-Science 0.1",
           "score": 1.43,
           "source": "https://www.vals.ai/models/deepseek_deepseek-v4.1-flash"
+        },
+        {
+          "name": "3DCodeBench",
+          "score": 53.3,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "BrowseComp",
+          "score": 91.5,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "CharXiv [RQ] (with tools)",
+          "score": 87.7,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "FinSearchComp-T3",
+          "score": 64.3,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "FrontierScience Research",
+          "score": 73.0,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "GDPval-AA",
+          "score": 86.8,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "JobBench",
+          "score": 63.2,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "MCP-Atlas",
+          "score": 84.4,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "MathVision (with tools)",
+          "score": 97.4,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "PosterBench",
+          "score": 75.3,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "ResearchRubrics",
+          "score": 80.9,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "SWE Atlas-Test Writing",
+          "score": 48.9,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "SWE-Atlas-QnA",
+          "score": 55.2,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "SWE-Atlas-Refactoring",
+          "score": 56.7,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "SpreadSheetBench",
+          "score": 33.0,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "Vision2Web",
+          "score": 79.2,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
         }
       ]
     },

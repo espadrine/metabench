@@ -5203,11 +5203,6 @@
           "source": "https://www.anthropic.com/news/claude-opus-5"
         },
         {
-          "name": "DeepSWE 1.1",
-          "score": 68.8,
-          "source": "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf"
-        },
-        {
           "name": "FrontierCode v1.1 Main",
           "score": 48,
           "source": "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf"
@@ -5245,16 +5240,6 @@
         {
           "name": "ArxivMath (with tools)",
           "score": 91.33,
-          "source": "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf"
-        },
-        {
-          "name": "Humanity's Last Exam",
-          "score": 56.3,
-          "source": "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf"
-        },
-        {
-          "name": "Humanity's Last Exam (with tools)",
-          "score": 64.7,
           "source": "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf"
         },
         {
@@ -5318,11 +5303,6 @@
           "source": "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf"
         },
         {
-          "name": "AutomationBench",
-          "score": 26,
-          "source": "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf"
-        },
-        {
           "name": "ARC-AGI-1",
           "score": 97.5,
           "source": "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf"
@@ -5376,11 +5356,6 @@
           "name": "Output speed",
           "score": 55.19,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
-        },
-        {
-          "name": "MCP-Atlas",
-          "score": 85.8,
-          "source": "https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2"
         },
         {
           "name": "Terminal-Bench 2.1",
@@ -5443,11 +5418,6 @@
           "source": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
         },
         {
-          "name": "HealthBench Professional",
-          "score": 59.8,
-          "source": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
-        },
-        {
           "name": "GDPval-AA v2",
           "score": 1824,
           "source": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
@@ -5460,16 +5430,6 @@
         {
           "name": "AutomationBench",
           "score": 26.9,
-          "source": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
-        },
-        {
-          "name": "ARC-AGI-1",
-          "score": 97.5,
-          "source": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
-        },
-        {
-          "name": "ARC-AGI-2",
-          "score": 90.42,
           "source": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
         },
         {
@@ -5488,48 +5448,8 @@
           "source": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
         },
         {
-          "name": "Chartography",
-          "score": 29.6,
-          "source": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
-        },
-        {
-          "name": "Chartography (with tools)",
-          "score": 83,
-          "source": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
-        },
-        {
-          "name": "BenchCAD Vision2Code",
-          "score": 0.366,
-          "source": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
-        },
-        {
-          "name": "BenchCAD Vision2Code (with tools)",
-          "score": 0.821,
-          "source": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
-        },
-        {
-          "name": "GDP.pdf",
-          "score": 83.4,
-          "source": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
-        },
-        {
-          "name": "GDP.pdf (with tools)",
-          "score": 85.5,
-          "source": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
-        },
-        {
-          "name": "OfficeQA",
-          "score": 78.1,
-          "source": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
-        },
-        {
           "name": "OfficeQA Pro",
           "score": 66.9,
-          "source": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
-        },
-        {
-          "name": "Toolathlon",
-          "score": 80.6,
           "source": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
         },
         {
@@ -5673,11 +5593,6 @@
           "source": "https://x.com/Alibaba_Qwen/status/2094968708288680276"
         },
         {
-          "name": "GDPval-AA v2",
-          "score": 1824,
-          "source": "https://research.meta.ai/blog/introducing-muse-spark-1-3"
-        },
-        {
           "name": "JobBench",
           "score": 65.7,
           "source": "https://research.meta.ai/blog/introducing-muse-spark-1-3"
@@ -5698,11 +5613,6 @@
           "source": "https://research.meta.ai/blog/introducing-muse-spark-1-3"
         },
         {
-          "name": "AutomationBench",
-          "score": 50.3,
-          "source": "https://research.meta.ai/blog/introducing-muse-spark-1-3"
-        },
-        {
           "name": "DeepSWE 1.1",
           "score": 74,
           "source": "https://research.meta.ai/blog/introducing-muse-spark-1-3"
@@ -5710,11 +5620,6 @@
         {
           "name": "SWE-Atlas-QnA",
           "score": 52.7,
-          "source": "https://research.meta.ai/blog/introducing-muse-spark-1-3"
-        },
-        {
-          "name": "Terminal-Bench 2.1",
-          "score": 86.7,
           "source": "https://research.meta.ai/blog/introducing-muse-spark-1-3"
         },
         {
@@ -5751,16 +5656,6 @@
           "name": "AA-AutomationBench Partial Score",
           "score": 56.57,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
-        },
-        {
-          "name": "DeepSWE 1.1",
-          "score": 74,
-          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/"
-        },
-        {
-          "name": "GDPval-AA v2",
-          "score": 1824,
-          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/"
         },
         {
           "name": "Finance Agent v2",
@@ -5803,21 +5698,6 @@
           "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/"
         },
         {
-          "name": "OSWorld 2.0",
-          "score": 75.4,
-          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/"
-        },
-        {
-          "name": "BioMystery Bench",
-          "score": 90.1,
-          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/"
-        },
-        {
-          "name": "BioMystery Bench Hard",
-          "score": 49.4,
-          "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/"
-        },
-        {
           "name": "LABBench2",
           "score": 84.2,
           "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/"
@@ -5843,18 +5723,8 @@
           "source": "https://openai.com/index/gpt-6-astra/"
         },
         {
-          "name": "AutomationBench",
-          "score": 26.9,
-          "source": "https://openai.com/index/gpt-6-astra/"
-        },
-        {
           "name": "BenchCAD (with tools)",
           "score": 82.1,
-          "source": "https://openai.com/index/gpt-6-astra/"
-        },
-        {
-          "name": "BrowseComp",
-          "score": 90.8,
           "source": "https://openai.com/index/gpt-6-astra/"
         },
         {
@@ -5898,11 +5768,6 @@
           "source": "https://openai.com/index/gpt-6-astra/"
         },
         {
-          "name": "Humanity's Last Exam (with tools)",
-          "score": 63.6,
-          "source": "https://openai.com/index/gpt-6-astra/"
-        },
-        {
           "name": "HealthBench Professional",
           "score": 56.4,
           "source": "https://openai.com/index/gpt-6-astra/"
@@ -5918,23 +5783,8 @@
           "source": "https://openai.com/index/gpt-6-astra/"
         },
         {
-          "name": "SRE-Bench",
-          "score": 12.5,
-          "source": "https://openai.com/index/gpt-6-astra/"
-        },
-        {
-          "name": "ARC-AGI-3",
-          "score": 30.2,
-          "source": "https://openai.com/index/gpt-6-astra/"
-        },
-        {
           "name": "ARC-AGI-2",
           "score": 90.4,
-          "source": "https://openai.com/index/gpt-6-astra/"
-        },
-        {
-          "name": "ARC-AGI-1",
-          "score": 97.5,
           "source": "https://openai.com/index/gpt-6-astra/"
         },
         {
@@ -5948,28 +5798,8 @@
           "source": "https://api-docs.deepseek.com/news/news260910"
         },
         {
-          "name": "Humanity's Last Exam",
-          "score": 56.3,
-          "source": "https://api-docs.deepseek.com/news/news260910"
-        },
-        {
-          "name": "Terminal-Bench 2.1",
-          "score": 89.1,
-          "source": "https://api-docs.deepseek.com/news/news260910"
-        },
-        {
           "name": "Terminal-Bench v3.0",
           "score": 43.3,
-          "source": "https://api-docs.deepseek.com/news/news260910"
-        },
-        {
-          "name": "Terminal-Bench 4.0",
-          "score": 51.8,
-          "source": "https://api-docs.deepseek.com/news/news260910"
-        },
-        {
-          "name": "DeepSWE 1.1",
-          "score": 74,
           "source": "https://api-docs.deepseek.com/news/news260910"
         },
         {
@@ -5985,16 +5815,6 @@
         {
           "name": "ExploitGym",
           "score": 22.1,
-          "source": "https://api-docs.deepseek.com/news/news260910"
-        },
-        {
-          "name": "Humanity's Last Exam (with tools)",
-          "score": 63.6,
-          "source": "https://api-docs.deepseek.com/news/news260910"
-        },
-        {
-          "name": "AutomationBench",
-          "score": 50.3,
           "source": "https://api-docs.deepseek.com/news/news260910"
         },
         {
@@ -6016,11 +5836,6 @@
           "name": "ZeroBench (with tools)",
           "score": 52,
           "source": "https://api-docs.deepseek.com/news/news260910"
-        },
-        {
-          "name": "DeepSWE 1.1",
-          "score": 74,
-          "source": "https://mimo.xiaomi.com/mimo-v2-6"
         },
         {
           "name": "ProgramBench",
@@ -6043,11 +5858,6 @@
           "source": "https://mimo.xiaomi.com/mimo-v2-6"
         },
         {
-          "name": "AutomationBench",
-          "score": 50.3,
-          "source": "https://mimo.xiaomi.com/mimo-v2-6"
-        },
-        {
           "name": "Agents' Last Exam",
           "score": 31.6,
           "source": "https://mimo.xiaomi.com/mimo-v2-6"
@@ -6058,18 +5868,8 @@
           "source": "https://mimo.xiaomi.com/mimo-v2-6"
         },
         {
-          "name": "Terminal-Bench 2.1",
-          "score": 89.1,
-          "source": "https://mimo.xiaomi.com/mimo-v2-6"
-        },
-        {
           "name": "OSWorld-Verified",
           "score": 83.4,
-          "source": "https://mimo.xiaomi.com/mimo-v2-6"
-        },
-        {
-          "name": "JobBench",
-          "score": 65.7,
           "source": "https://mimo.xiaomi.com/mimo-v2-6"
         },
         {
@@ -6078,48 +5878,8 @@
           "source": "https://mimo.xiaomi.com/mimo-v2-6"
         },
         {
-          "name": "ExploitGym",
-          "score": 22.1,
-          "source": "https://mimo.xiaomi.com/mimo-v2-6"
-        },
-        {
-          "name": "ExploitBench",
-          "score": 70,
-          "source": "https://mimo.xiaomi.com/mimo-v2-6"
-        },
-        {
-          "name": "Terminal-Bench 4.0",
-          "score": 52.3,
-          "source": "https://www.anthropic.com/claude-opus-5-5"
-        },
-        {
-          "name": "FrontierCode v1.1 Main",
-          "score": 48,
-          "source": "https://www.anthropic.com/claude-opus-5-5"
-        },
-        {
           "name": "CursorBench 4.0",
           "score": 46.6,
-          "source": "https://www.anthropic.com/claude-opus-5-5"
-        },
-        {
-          "name": "GDPval-AA",
-          "score": 1708,
-          "source": "https://www.anthropic.com/claude-opus-5-5"
-        },
-        {
-          "name": "AutomationBench",
-          "score": 26.9,
-          "source": "https://www.anthropic.com/claude-opus-5-5"
-        },
-        {
-          "name": "Humanity's Last Exam (with tools)",
-          "score": 63.6,
-          "source": "https://www.anthropic.com/claude-opus-5-5"
-        },
-        {
-          "name": "Terminal-Bench-Science 0.1",
-          "score": 29,
           "source": "https://www.anthropic.com/claude-opus-5-5"
         },
         {
@@ -6133,44 +5893,9 @@
           "source": "https://www.anthropic.com/claude-opus-5-5"
         },
         {
-          "name": "AutomationBench",
-          "score": 26.9,
-          "source": "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
-        },
-        {
-          "name": "FrontierCode v1.1 Main",
-          "score": 48,
-          "source": "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
-        },
-        {
-          "name": "DeepSWE 1.1",
-          "score": 73.7,
-          "source": "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
-        },
-        {
           "name": "Agents' Last Exam",
           "score": 52.7,
           "source": "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
-        },
-        {
-          "name": "OSWorld 2.0",
-          "score": 70.2,
-          "source": "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
-        },
-        {
-          "name": "Terminal-Bench 4.0",
-          "score": 52.3,
-          "source": "https://www-cdn.anthropic.com/870c8f525702625d2c62fc6dd04c857e3250bec1/Claude%20Sonnet%205.5%20System%20Card.pdf"
-        },
-        {
-          "name": "Terminal-Bench-Science 0.1",
-          "score": 29,
-          "source": "https://www-cdn.anthropic.com/870c8f525702625d2c62fc6dd04c857e3250bec1/Claude%20Sonnet%205.5%20System%20Card.pdf"
-        },
-        {
-          "name": "Toolathlon",
-          "score": 80.6,
-          "source": "https://www-cdn.anthropic.com/870c8f525702625d2c62fc6dd04c857e3250bec1/Claude%20Sonnet%205.5%20System%20Card.pdf"
         },
         {
           "name": "Toolathlon (pass@3)",
@@ -6193,64 +5918,9 @@
           "source": "https://mistral.ai/news/mistral-large-4/"
         },
         {
-          "name": "Humanity's Last Exam",
-          "score": 56.3,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "Terminal-Bench 4.0",
-          "score": 51.8,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "DeepSWE 1.1",
-          "score": 74,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "ProgramBench (Almost Solved)",
-          "score": 37,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "NL2Repo",
-          "score": 75.3,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "AutomationBench",
-          "score": 50.3,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "Agents' Last Exam",
-          "score": 28.6,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
           "name": "Apex Bench v1.1",
           "score": 65.8,
           "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "Chartography (with tools)",
-          "score": 84,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "BabyVision (with tools)",
-          "score": 94.1,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "ZeroBench (with tools)",
-          "score": 52,
-          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-        },
-        {
-          "name": "AutomationBench",
-          "score": 50.3,
-          "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
         },
         {
           "name": "BankerToolBench",
@@ -6260,11 +5930,6 @@
         {
           "name": "GDP.pdf",
           "score": 21.6,
-          "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
-        },
-        {
-          "name": "Terminal-Bench 4.0",
-          "score": 51.8,
           "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
         },
         {
@@ -6278,33 +5943,13 @@
           "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
         },
         {
-          "name": "OSWorld 2.0",
-          "score": 70.6,
-          "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
-        },
-        {
           "name": "PostTrainBench",
           "score": 40.4,
           "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
         },
         {
-          "name": "DeepSWE 1.1",
-          "score": 74,
-          "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
-        },
-        {
-          "name": "NL2Repo",
-          "score": 75.3,
-          "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
-        },
-        {
           "name": "SWE-Refactor",
           "score": 31,
-          "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
-        },
-        {
-          "name": "BabyVision (with tools)",
-          "score": 94.1,
           "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
         },
         {
@@ -6331,6 +5976,81 @@
           "name": "FrontierCode 2.0",
           "score": 31.15,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "3DCodeBench",
+          "score": 54.3,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "CharXiv [RQ] (with tools)",
+          "score": 89.3,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "Claw-Eval (pass^3)",
+          "score": 80.8,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "FinSearchComp-T3",
+          "score": 64.0,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "FrontierScience Research",
+          "score": 78.0,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "GDPval-AA",
+          "score": 87.7,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "JobBench",
+          "score": 66.7,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "PaperBench",
+          "score": 79.1,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "ResearchRubrics",
+          "score": 72.9,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "SWE Atlas-Test Writing",
+          "score": 62.2,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "SWE-Atlas-Refactoring",
+          "score": 51.9,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "SkillsBench",
+          "score": 60.4,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "SpreadSheetBench",
+          "score": 33.0,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 53.9,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "Vision2Web",
+          "score": 80.2,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
         }
       ]
     },
@@ -11399,16 +11119,6 @@
           "source": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
         },
         {
-          "name": "SWE-bench Pro",
-          "score": 69.2,
-          "source": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
-        },
-        {
-          "name": "DeepSWE 1.1",
-          "score": 59,
-          "source": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
-        },
-        {
           "name": "NL2Repo",
           "score": 69.4,
           "source": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
@@ -11692,6 +11402,101 @@
           "name": "Public Benefits Bench",
           "score": 68.13,
           "source": "https://www.vals.ai/models/anthropic_claude-opus-4-8"
+        },
+        {
+          "name": "3DCodeBench",
+          "score": 52.7,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 41.0,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "BrowseComp",
+          "score": 84.3,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "CharXiv [RQ] (with tools)",
+          "score": 89.9,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "Claw-Eval (pass^3)",
+          "score": 82.0,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "MCP-Atlas",
+          "score": 82.2,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "MathVision (with tools)",
+          "score": 97.1,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "NL2Repo",
+          "score": 69.7,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "PaperBench",
+          "score": 72.9,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "PosterBench",
+          "score": 82.3,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "ProgramBench (Almost Solved)",
+          "score": 16.5,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "SWE Atlas-Test Writing",
+          "score": 49.6,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "SWE-Atlas-QnA",
+          "score": 57.3,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "SWE-Atlas-Refactoring",
+          "score": 46.7,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "SkillsBench",
+          "score": 59.2,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 74.6,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 23.6,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "VideoMME",
+          "score": 86.0,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "Vision2Web",
+          "score": 76.1,
+          "source": "https://longcat.ai/blog/longcat-2.5/"
         }
       ]
     },
