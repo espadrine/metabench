@@ -2002,43 +2002,8 @@
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
-          "name": "Terminal-Bench 2.1",
-          "score": 51.7,
-          "source": "https://huggingface.co/Qwen/Qwen3.8-27B"
-        },
-        {
-          "name": "SWE-bench Pro",
-          "score": 51.2,
-          "source": "https://huggingface.co/Qwen/Qwen3.8-27B"
-        },
-        {
-          "name": "IFBench",
-          "score": 77,
-          "source": "https://huggingface.co/Qwen/Qwen3.8-27B"
-        },
-        {
-          "name": "GPQA Diamond",
-          "score": 83.5,
-          "source": "https://huggingface.co/Qwen/Qwen3.8-27B"
-        },
-        {
-          "name": "Humanity's Last Exam",
-          "score": 22,
-          "source": "https://huggingface.co/Qwen/Qwen3.8-27B"
-        },
-        {
-          "name": "OSWorld-Verified",
-          "score": 65.9,
-          "source": "https://huggingface.co/Qwen/Qwen3.8-27B"
-        },
-        {
           "name": "CharXiv [RQ]",
           "score": 78.8,
-          "source": "https://huggingface.co/Qwen/Qwen3.8-27B"
-        },
-        {
-          "name": "OmniDocBench 1.5",
-          "score": 75.8,
           "source": "https://huggingface.co/Qwen/Qwen3.8-27B"
         },
         {
@@ -2097,28 +2062,13 @@
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
-          "name": "Terminal-Bench 2.1",
-          "score": 51.7,
-          "source": "https://recursive.com/updates/introducing-recursive-flint"
-        },
-        {
           "name": "SWE-bench Pro",
           "score": 86,
           "source": "https://recursive.com/updates/introducing-recursive-flint"
         },
         {
-          "name": "SWE-bench Verified",
-          "score": 76,
-          "source": "https://recursive.com/updates/introducing-recursive-flint"
-        },
-        {
           "name": "LiveCodeBench",
           "score": 63.5,
-          "source": "https://recursive.com/updates/introducing-recursive-flint"
-        },
-        {
-          "name": "IFBench",
-          "score": 77,
           "source": "https://recursive.com/updates/introducing-recursive-flint"
         },
         {
@@ -2139,11 +2089,6 @@
         {
           "name": "DeepSWE",
           "score": 4.4,
-          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-33B"
-        },
-        {
-          "name": "SWE-bench Pro",
-          "score": 51.2,
           "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-33B"
         },
         {
@@ -2207,19 +2152,144 @@
           "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-33B"
         },
         {
-          "name": "GPQA Diamond",
-          "score": 83.5,
-          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-33B"
-        },
-        {
-          "name": "AIME 2026",
-          "score": 94.7,
-          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-33B"
-        },
-        {
           "name": "AA-LCR",
           "score": 83.3,
           "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-33B"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 6.3,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 1.5,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "DeepSWE 1.1",
+          "score": 4.4,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 0.5,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "Terminal-Bench 2.1 (Pi harness)",
+          "score": 51.7,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "SWE-bench Pro v2 (Hard)",
+          "score": 44.3,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "SWE-bench Multilingual",
+          "score": 66.9,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "BrowseComp (with context manage)",
+          "score": 63.9,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "MCP-Atlas (Public)",
+          "score": 75.5,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 478,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 792,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "JobBench",
+          "score": 16.1,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 6.8,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "EnterpriseOps-Gym",
+          "score": 34.7,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "Diligence Bench",
+          "score": 40.9,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 11.8,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "PerceptionBench",
+          "score": 42.8,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 74.3,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "OmniDocBench 1.5",
+          "score": 90.4,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "Chartography",
+          "score": 17.4,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "Chartography (with tools)",
+          "score": 25.1,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "ZeroBench",
+          "score": 9,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "ZeroBench (with tools)",
+          "score": 17,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "LongBench v2",
+          "score": 33.1,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "AA-Omniscience Index",
+          "score": -32.2,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "AA-Omniscience Non-Hallucination Rate",
+          "score": 16.4,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "ComplexConstraints v1.0",
+          "score": 35.6,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
         }
       ]
     },

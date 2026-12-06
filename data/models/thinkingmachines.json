@@ -1,6 +1,370 @@
 {
   "models": [
     {
+      "name": "Inkling 2 Mini",
+      "company": "Thinking Machines",
+      "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+      "release_date": "2026-11-20",
+      "capabilities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 0.15,
+          "source": "https://tinker-docs.thinkingmachines.ai/tinker/models/"
+        },
+        {
+          "name": "Output cost",
+          "score": 0.5,
+          "source": "https://tinker-docs.thinkingmachines.ai/tinker/models/"
+        },
+        {
+          "name": "Size",
+          "score": 26.4,
+          "source": "https://thinkingmachines.ai/model-card/inkling-2-mini/"
+        },
+        {
+          "name": "Active parameters",
+          "score": 3.4,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 20.1,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "Vals Index",
+          "score": 46.5,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 15.1,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "DeepSWE 1.1",
+          "score": 48.2,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 5.6,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "Terminal-Bench 2.1 (Pi harness)",
+          "score": 71.6,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "SWE-bench Pro v2 (Hard)",
+          "score": 77.9,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "SWE-bench Multilingual",
+          "score": 73.7,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "SWE-bench Verified",
+          "score": 79.2,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "Vibe Code Bench",
+          "score": 77.9,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "PMPP-Hard AUC (task-hours)",
+          "score": 455.82,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "BrowseComp (with context manage)",
+          "score": 79,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "DeepSearchQA",
+          "score": 85.3,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "MCP-Atlas (Public)",
+          "score": 82.7,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1263,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1319,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "JobBench",
+          "score": 49.6,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 41.8,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "EnterpriseOps-Gym",
+          "score": 42,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "Vals Finance Index",
+          "score": 50.1,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "AA-AnalystAgent",
+          "score": 46.3,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "Diligence Bench",
+          "score": 48.6,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 16.8,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "PerceptionBench",
+          "score": 57.5,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 74.9,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "OmniDocBench 1.5",
+          "score": 92.8,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "ScreenSpot-Pro",
+          "score": 76.5,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "ScreenSpot-Pro (with tools)",
+          "score": 87.7,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "Chartography",
+          "score": 22.1,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "Chartography (with tools)",
+          "score": 72.5,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "ZeroBench",
+          "score": 17,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "ZeroBench (with tools)",
+          "score": 34,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "LongBench v2",
+          "score": 66.9,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "MRCR v2: 8-needle 256K",
+          "score": 46.4,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "AA-Omniscience Index",
+          "score": -8.6,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "AA-Omniscience Non-Hallucination Rate",
+          "score": 63.4,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "ComplexConstraints v1.0",
+          "score": 33.4,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "ARC-AGI-1",
+          "score": 84.5,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "ARC-AGI-2",
+          "score": 49.3,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "MultiChallenge",
+          "score": 50,
+          "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 20.13,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 5.56,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 1.43,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 15.1,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "GDPval-AA",
+          "score": 1318.54,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 41.8,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AnalystAgent",
+          "score": 46.25,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "EnterpriseOps-Gym",
+          "score": 41.99,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 151824.2,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "BioMystery Bench",
+          "score": 47.78,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-mini-1117"
+        },
+        {
+          "name": "CyberBench",
+          "score": 74.58,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-mini-1117"
+        },
+        {
+          "name": "IOI",
+          "score": 11.61,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-mini-1117"
+        },
+        {
+          "name": "Harvey LAB (Vals)",
+          "score": 5,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-mini-1117"
+        },
+        {
+          "name": "Legal Research Bench",
+          "score": 17.79,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-mini-1117"
+        },
+        {
+          "name": "MedCode",
+          "score": 25.72,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-mini-1117"
+        },
+        {
+          "name": "MedScribe",
+          "score": 86.37,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-mini-1117"
+        },
+        {
+          "name": "MysteryMechanism",
+          "score": 22.97,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-mini-1117"
+        },
+        {
+          "name": "ProgramBench",
+          "score": 0.5,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-mini-1117"
+        },
+        {
+          "name": "SAGE",
+          "score": 85.9,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-mini-1117"
+        },
+        {
+          "name": "SkillsBench",
+          "score": 43.24,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-mini-1117"
+        },
+        {
+          "name": "SWE-bench Multimodal",
+          "score": 37.92,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-mini-1117"
+        },
+        {
+          "name": "Tax Agent Bench",
+          "score": 14.12,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-mini-1117"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 6.57,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-mini-1117"
+        },
+        {
+          "name": "Vals Index",
+          "score": 44.03,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-mini-1117"
+        },
+        {
+          "name": "ProofBench",
+          "score": 18,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-mini-1117"
+        }
+      ]
+    },
+    {
       "name": "Inkling 2 Small",
       "company": "Thinking Machines",
       "url": "https://thinkingmachines.ai/news/inkling-2-small/",

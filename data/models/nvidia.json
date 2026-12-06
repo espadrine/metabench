@@ -200,6 +200,11 @@
           "name": "ITBench SRE",
           "score": 1.13,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1360,
+          "source": "https://lmarena.ai/"
         }
       ]
     },

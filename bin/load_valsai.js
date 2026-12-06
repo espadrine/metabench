@@ -494,6 +494,7 @@ const benchNameFromVals = {
 // When no entry exists, the provider prefix and a trailing date are stripped
 // from the key, and the remainder is compared against our model names.
 const modelNameFromVals = {
+  "thinkingmachines/inkling-mini-1117": "Inkling 2 Mini",
   "google/cobalt-c-high-1p00::high": "Gemini 4 Neon",
   "google/cobalt-c-high-1p00::low": "Gemini 4 Neon low",
   "google/cobalt-c-high-1p00": "Gemini 4 Neon",
