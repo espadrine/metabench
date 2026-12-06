@@ -1,6 +1,111 @@
 {
   "models": [
     {
+      "name": "Ling 3.2 Air",
+      "company": "Other",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+      "release_date": "2026-11-23",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Size",
+          "score": 124,
+          "source": "https://huggingface.co/inclusionAI/Ling-3.2-air"
+        },
+        {
+          "name": "Active parameters",
+          "score": 5.5,
+          "source": "https://huggingface.co/inclusionAI/Ling-3.2-air"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 61,
+          "source": "https://huggingface.co/inclusionAI/Ling-3.2-air"
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 16,
+          "source": "https://huggingface.co/inclusionAI/Ling-3.2-air"
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1340,
+          "source": "https://huggingface.co/inclusionAI/Ling-3.2-air"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 27,
+          "source": "https://huggingface.co/inclusionAI/Ling-3.2-air"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 23,
+          "source": "https://huggingface.co/inclusionAI/Ling-3.2-air"
+        },
+        {
+          "name": "Harvey LAB-AA",
+          "score": 87.7,
+          "source": "https://huggingface.co/inclusionAI/Ling-3.2-air"
+        },
+        {
+          "name": "Harvey LAB-AA (all-pass)",
+          "score": 8.3,
+          "source": "https://huggingface.co/inclusionAI/Ling-3.2-air"
+        },
+        {
+          "name": "Harvey LAB-AA (all-pass after hallucination check)",
+          "score": 0.8,
+          "source": "https://huggingface.co/inclusionAI/Ling-3.2-air"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 23.44,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 26.77,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 3.81,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 8.07,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 60.81,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AnalystAgent",
+          "score": 32.5,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 221887.73,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        }
+      ]
+    },
+    {
       "name": "Olala v1.0 Mini 7A1B",
       "company": "Other",
       "url": "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B",
@@ -122,7 +227,7 @@
         },
         {
           "name": "ResearchRubrics",
-          "score": 81.0,
+          "score": 81,
           "source": "https://longcat.ai/blog/longcat-2.5/"
         },
         {
@@ -147,7 +252,7 @@
         },
         {
           "name": "FrontierScience Research",
-          "score": 77.0,
+          "score": 77,
           "source": "https://longcat.ai/blog/longcat-2.5/"
         },
         {
