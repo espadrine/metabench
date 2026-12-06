@@ -96,6 +96,126 @@
       ]
     },
     {
+      "name": "Qwen4-Max",
+      "company": "Alibaba",
+      "url": "https://qwen.ai/blog?id=qwen4-max",
+      "release_date": "2026-11-16",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Size",
+          "score": 2400,
+          "source": "https://qwen.ai/blog?id=qwen4-max"
+        },
+        {
+          "name": "Active parameters",
+          "score": 71,
+          "source": "https://qwen.ai/blog?id=qwen4-max"
+        },
+        {
+          "name": "Work360",
+          "score": 52.69,
+          "source": "https://qwen.ai/blog?id=qwen4-max"
+        },
+        {
+          "name": "Last Secure Code Bench (function-level pass)",
+          "score": 31.8,
+          "source": "https://qwen.ai/blog?id=qwen4-max"
+        },
+        {
+          "name": "Last Secure Code Bench (all three granularities)",
+          "score": 14.7,
+          "source": "https://qwen.ai/blog?id=qwen4-max"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 42.79,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 48.48,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 23.33,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 26.45,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "APEX-Agents",
+          "score": 59.14,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "GDPval-AA",
+          "score": 1809.72,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 72.56,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AnalystAgent",
+          "score": 46.25,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "EnterpriseOps-Gym",
+          "score": 48.52,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 104939.78,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Harvey LAB (Vals)",
+          "score": 21.25,
+          "source": "https://www.vals.ai/models/alibaba_qwen4-max"
+        },
+        {
+          "name": "Legal Research Bench",
+          "score": 41.35,
+          "source": "https://www.vals.ai/models/alibaba_qwen4-max"
+        },
+        {
+          "name": "Tax Agent Bench",
+          "score": 40.35,
+          "source": "https://www.vals.ai/models/alibaba_qwen4-max"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 48.49,
+          "source": "https://www.vals.ai/models/alibaba_qwen4-max"
+        },
+        {
+          "name": "Vals Index",
+          "score": 61.66,
+          "source": "https://www.vals.ai/models/alibaba_qwen4-max"
+        }
+      ]
+    },
+    {
       "name": "Qwen3.8-Max-0902",
       "company": "Alibaba",
       "url": "https://x.com/Alibaba_Qwen/status/2094968708288680276",
@@ -2262,6 +2382,21 @@
           "name": "Terminal-Bench 4.0",
           "score": 18.69,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Work360",
+          "score": 47.74,
+          "source": "https://qwen.ai/blog?id=qwen4-max"
+        },
+        {
+          "name": "Last Secure Code Bench (function-level pass)",
+          "score": 22,
+          "source": "https://qwen.ai/blog?id=qwen4-max"
+        },
+        {
+          "name": "Last Secure Code Bench (all three granularities)",
+          "score": 8,
+          "source": "https://qwen.ai/blog?id=qwen4-max"
         }
       ]
     },
