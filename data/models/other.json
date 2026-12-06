@@ -1,6 +1,34 @@
 {
   "models": [
     {
+      "name": "Olala v1.0 Mini 7A1B",
+      "company": "Other",
+      "url": "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B",
+      "release_date": "2026-10-30",
+      "capabilities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Size",
+          "score": 7,
+          "source": "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+        },
+        {
+          "name": "Active parameters",
+          "score": 1,
+          "source": "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+        }
+      ]
+    },
+    {
       "name": "LongCat 2.5",
       "company": "Other",
       "url": "https://longcat.ai/blog/longcat-2.5/",
