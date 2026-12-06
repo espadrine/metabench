@@ -361,6 +361,11 @@
           "name": "ProofBench",
           "score": 18,
           "source": "https://www.vals.ai/models/thinkingmachines_inkling-mini-1117"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1344,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -950,6 +955,11 @@
           "name": "AI SWE (FMR-Bench)",
           "score": 51.3,
           "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1403,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -1263,7 +1273,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1405,
+          "score": 1414,
           "source": "https://lmarena.ai/"
         },
         {
@@ -1778,7 +1788,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1441,
+          "score": 1444,
           "source": "https://lmarena.ai/"
         },
         {

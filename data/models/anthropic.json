@@ -1162,6 +1162,11 @@
           "name": "FrontierCode 2.0",
           "score": 23.2,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1398,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -2096,7 +2101,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1476,
+          "score": 1469,
           "source": "https://lmarena.ai/"
         },
         {
@@ -5524,7 +5529,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1489,
+          "score": 1506,
           "source": "https://lmarena.ai/"
         },
         {
@@ -6527,7 +6532,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1490,
+          "score": 1502,
           "source": "https://lmarena.ai/"
         },
         {
@@ -7354,7 +7359,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1461,
+          "score": 1442,
           "source": "https://lmarena.ai/"
         },
         {
@@ -11230,7 +11235,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1474,
+          "score": 1454,
           "source": "https://lmarena.ai/"
         },
         {
@@ -12558,7 +12563,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1494,
+          "score": 1483,
           "source": "https://lmarena.ai/"
         },
         {
@@ -13466,7 +13471,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1472,
+          "score": 1458,
           "source": "https://lmarena.ai/"
         },
         {
@@ -15403,7 +15408,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1498,
+          "score": 1497,
           "source": "https://lmarena.ai/"
         },
         {
@@ -17261,7 +17266,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1470,
+          "score": 1451,
           "source": "https://lmarena.ai/"
         },
         {
@@ -19683,7 +19688,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1455,
+          "score": 1438,
           "source": "https://lmarena.ai/"
         },
         {
@@ -20235,7 +20240,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1448,
+          "score": 1418,
           "source": "https://lmarena.ai/"
         },
         {
@@ -20637,7 +20642,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1414,
+          "score": 1366,
           "source": "https://lmarena.ai/"
         },
         {
@@ -22034,7 +22039,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1325,
+          "score": 1255,
           "source": "https://lmarena.ai/"
         },
         {
@@ -22537,7 +22542,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1343,
+          "score": 1298,
           "source": "https://lmarena.ai/"
         },
         {
@@ -22804,7 +22809,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1322,
+          "score": 1262,
           "source": "https://lmarena.ai/"
         },
         {
@@ -22956,7 +22961,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1281,
+          "score": 1218,
           "source": "https://lmarena.ai/"
         },
         {
@@ -23128,7 +23133,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1262,
+          "score": 1195,
           "source": "https://lmarena.ai/"
         },
         {

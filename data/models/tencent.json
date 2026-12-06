@@ -545,6 +545,11 @@
           "name": "AA-AutomationBench Partial Score",
           "score": 18.41,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1440,
+          "source": "https://lmarena.ai/"
         }
       ]
     }

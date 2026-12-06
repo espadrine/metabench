@@ -7,10 +7,6 @@ const { normalizeModelName, isUnambiguousModelMatch, levenshteinDistance } = req
 const { loadModels } = require('../lib/load-models');
 
 function main() {
-  // Parse command line arguments
-  const args = process.argv.slice(2);
-  const verbose = args.includes('--verbose') || args.includes('-v');
-
   const valsData = loadValsData("./data/valsai.json");
   const models = loadModels();
 
@@ -25,7 +21,7 @@ function main() {
   logMatchSummary(modelMatches, unambiguousModels, ambiguousModels);
 
   // Update unambiguous matches
-  updateUnambiguousModels(unambiguousModels, models, verbose);
+  updateUnambiguousModels(unambiguousModels, models);
 
   // Store ambiguous/unmatched models
   storeMissingBenchmarks(ambiguousModels, models, "./data/missing_valsai_benchmarks.csv");
@@ -188,7 +184,7 @@ function isUnambiguousMatch(match) {
 }
 
 // Update model files with new Vals AI benchmarks for unambiguous matches
-function updateUnambiguousModels(unambiguousModels, models, verbose = false) {
+function updateUnambiguousModels(unambiguousModels, models) {
   if (unambiguousModels.length === 0) {
     console.error('No unambiguous model matches to update.');
     return;
@@ -231,9 +227,6 @@ function updateUnambiguousModels(unambiguousModels, models, verbose = false) {
           modelToUpdate.benchmarks[existingBenchmarkIndex] = benchmark;
           console.error(`Updated existing benchmark for ${modelName} (${match.valsModel.key}): ${existingBenchmark.score} -> ${benchmark.score}`);
         } else {
-          if (verbose) {
-            console.error(`Benchmark already exists for ${modelName} (${match.valsModel.key}) with same score (${benchmark.score}), no update needed`);
-          }
           continue;
         }
       } else {

@@ -350,7 +350,6 @@ function updateUnambiguousModels(unambiguousModels, models) {
         modelToUpdate.benchmarks[existingBenchmarkIndex] = match.benchmark;
         console.warn(`🔄 Updated existing benchmark for ${modelName} (${match.lmarenaModel.name}): ${existingBenchmark.score} → ${match.benchmark.score}`);
       } else {
-        console.warn(`ℹ️  Benchmark already exists for ${modelName} (${match.lmarenaModel.name}) with same rating (${match.benchmark.score}), no update needed`);
         continue;
       }
     } else {
@@ -385,68 +384,171 @@ function storeMissingBenchmarks(missingBenchmarks, outputFilePath) {
   console.warn(`Stored ${modelsToStore.length} models with ambiguous/unmatched benchmarks to ${outputPath}`);
 }
 
-// Load the LMArena data from the downloaded JSON file
-// If the file exists, load it from there.
-// If not, try to download it from the LMArena API, but handle failures gracefully.
+// Load the LMArena data from the JSON file, downloading it first if missing.
 function loadLMArenaData(pathToJSONFile) {
   const jsonFilePath = path.resolve(pathToJSONFile);
 
-  // Check if file exists first
-  if (fs.existsSync(jsonFilePath)) {
-    console.warn(`Loading LMArena data from ${jsonFilePath}`);
-    const content = fs.readFileSync(jsonFilePath, 'utf8');
-    return JSON.parse(content);
+  if (!fs.existsSync(jsonFilePath)) {
+    console.warn(`LMArena data file not found at ${jsonFilePath}, downloading...`);
+
+    try {
+      downloadLMArenaData(jsonFilePath);
+      console.warn(`Successfully downloaded LMArena data to ${jsonFilePath}`);
+    } catch (error) {
+      console.error(`❌ Failed to download LMArena data: ${error.message}`);
+      console.error(`📋 To use this script, you need to provide LMArena data in JSON format.`);
+      console.error(`📁 Expected file location: ${jsonFilePath}`);
+      console.error(`📝 Expected format: {"text": {"model-name": {"rating": number, ...}}}`);
+      console.error(`🌐 You can try to download it manually from https://lmarena.ai/leaderboard/text`);
+      console.error(`   or create a sample file with the expected format.`);
+      process.exit(1);
+    }
   }
 
-  // File doesn't exist, try to download it
-  console.warn(`LMArena data file not found at ${jsonFilePath}`);
-  console.warn(`Attempting to download LMArena data from API...`);
-
-  try {
-    downloadLMArenaData(jsonFilePath);
-    console.warn(`Successfully downloaded LMArena data to ${jsonFilePath}`);
-    const content = fs.readFileSync(jsonFilePath, 'utf8');
-    return JSON.parse(content);
-  } catch (error) {
-    console.error(`❌ Failed to download LMArena data: ${error.message}`);
-    console.error(`📋 To use this script, you need to provide LMArena data in JSON format.`);
-    console.error(`📁 Expected file location: ${jsonFilePath}`);
-    console.error(`📝 Expected format: {"text": {"model-name": {"rating": number, ...}}}`);
-    console.error(`🌐 You can try to download it manually from https://lmarena.ai/leaderboard/text`);
-    console.error(`   or create a sample file with the expected format.`);
-    process.exit(1);
-  }
+  console.warn(`Loading LMArena data from ${jsonFilePath}`);
+  return JSON.parse(fs.readFileSync(jsonFilePath, 'utf8'));
 }
 
-// Fetch the data directly from LMArena API
-// The endpoint returns React Server Component data that contains JSON
+// Download the latest LMArena leaderboard data.
+//
+// lmarena.ai redirects to arena.ai and sits behind Cloudflare, so its HTML and
+// RSC endpoints cannot be fetched with curl. The arena authors publish the same
+// leaderboard as a Hugging Face dataset (lmarena-ai/leaderboard-dataset), with
+// one "latest" snapshot per arena. The Hugging Face datasets server serves those
+// rows as JSON, which avoids needing a parquet reader here.
+//
+// The rows are stored in the format this loader expects:
+//   {"text": {"<model-slug>": {rating, ratingUpper, ratingLower, ...}}}
+// The slugs are derived from the display names, in the same form the data file
+// already uses, so that KNOWN_MODEL_MAPPINGS and the name matching still apply.
+const LMARENA_DATASET = 'lmarena-ai/leaderboard-dataset';
+// The datasets server filters server-side: the text arena has ~7000 rows (one
+// per category), and only the "overall" rows are wanted.
+const LMARENA_ROWS_URL = 'https://datasets-server.huggingface.co/filter';
+const LMARENA_WHERE = '"category"=\'overall\'';
+const LMARENA_ARENAS = ['text'];
+
 function downloadLMArenaData(pathToStoreJSONFile) {
-  const { execSync } = require('child_process');
+  const data = {};
 
-  // Use curl to fetch the RSC data
-  const curlCommand = `curl -sL 'https://arena.ai/leaderboard/text' -H 'RSC: 1'`;
-
-  try {
-    const result = execSync(curlCommand, { encoding: 'utf8' });
-
-    // Save the raw HTML response for debugging
-    const htmlFilePath = path.resolve('./data/lmarena.html');
-    fs.writeFileSync(htmlFilePath, result, 'utf8');
-    console.warn(`Saved raw HTML response to ${htmlFilePath} for debugging`);
-
-    // Parse the RSC response to extract JSON data
-    const parsedData = parseRSCResponse(result);
-
-    if (!parsedData) {
-      throw new Error('Could not extract JSON data from RSC response');
+  for (const arena of LMARENA_ARENAS) {
+    let rows;
+    try {
+      rows = downloadLMArenaRows(arena);
+    } catch (error) {
+      // Fall back to an RSC snapshot saved earlier in data/lmarena.html.
+      const snapshotPath = path.resolve('./data/lmarena.html');
+      if (!fs.existsSync(snapshotPath)) {
+        throw error;
+      }
+      console.warn(`Using the saved RSC snapshot in ${snapshotPath} instead`);
+      const snapshot = parseRSCResponse(fs.readFileSync(snapshotPath, 'utf8'));
+      if (!snapshot) {
+        throw error;
+      }
+      data[arena] = snapshot[arena] || Object.values(snapshot)[0];
+      continue;
+    }
+    if (rows.length === 0) {
+      throw new Error(`The ${arena} arena of ${LMARENA_DATASET} returned no rows`);
     }
 
-    // Store the extracted JSON
-    fs.writeFileSync(pathToStoreJSONFile, JSON.stringify(parsedData, null, 2), 'utf8');
-    console.warn(`Downloaded and stored LMArena data to ${pathToStoreJSONFile}`);
-  } catch (error) {
-    throw new Error(`Failed to download LMArena data: ${error.message}`);
+    const arenaData = {};
+    for (const row of rows) {
+      if (row.category && row.category !== 'overall') continue;
+      if (typeof row.rating !== 'number') continue;
+
+      const slug = slugifyModelName(row.model_name);
+      arenaData[slug] = {
+        rating: Math.round(row.rating),
+        modelOrganization: prettifyOrganization(row.organization),
+        ratingUpper: typeof row.rating_upper === 'number' ? Math.round(row.rating_upper) : null,
+        ratingLower: typeof row.rating_lower === 'number' ? Math.round(row.rating_lower) : null,
+        license: row.license || '',
+        modelUrl: ''
+      };
+    }
+    data[arena] = arenaData;
+    console.warn(`Downloaded ${Object.keys(arenaData).length} models from the LMArena '${arena}' arena`);
   }
+
+  fs.writeFileSync(pathToStoreJSONFile, JSON.stringify(data, null, 2), 'utf8');
+  console.warn(`Stored LMArena data to ${pathToStoreJSONFile}`);
+}
+
+// Download every overall row of one arena of the leaderboard dataset, a page at
+// a time.
+function downloadLMArenaRows(arena) {
+  const pageSize = 100;
+  const rows = [];
+  for (let offset = 0; ; offset += pageSize) {
+    const url = `${LMARENA_ROWS_URL}?dataset=${encodeURIComponent(LMARENA_DATASET)}`
+      + `&config=${encodeURIComponent(arena)}&split=latest`
+      + `&where=${encodeURIComponent(LMARENA_WHERE)}&offset=${offset}&length=${pageSize}`;
+    const payload = fetchJSON(url);
+    const batch = (payload && payload.rows) || [];
+    for (const item of batch) rows.push(item.row);
+    if (batch.length < pageSize) break;
+    sleep(1000);
+  }
+  return rows;
+}
+
+// Fetch JSON with retries: the datasets server rate-limits bursts with a 429
+// that can outlast a short backoff.
+function fetchJSON(url, attempts = 6) {
+  const { execFileSync } = require('child_process');
+  let lastError;
+  for (let attempt = 0; attempt < attempts; attempt++) {
+    try {
+      const body = execFileSync('curl', ['-sSfL', '--max-time', '120', '-H', 'User-Agent: metabench', url], {
+        encoding: 'utf8',
+        maxBuffer: 64 * 1024 * 1024
+      });
+      return JSON.parse(body);
+    } catch (error) {
+      lastError = error;
+      sleep(5000 * Math.pow(2, attempt));
+    }
+  }
+  throw new Error(`Could not download ${url}: ${lastError && lastError.message}`);
+}
+
+function sleep(milliseconds) {
+  Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, milliseconds);
+}
+
+// Turn a leaderboard display name into the slug form the data file uses,
+// eg. "Claude Opus 5.5 (High)" into "claude-opus-5.5-high".
+function slugifyModelName(name) {
+  return name.toLowerCase()
+    .replace(/\s*\(/g, '-')
+    .replace(/\)/g, '')
+    .replace(/[^a-z0-9.+_-]+/g, '-')
+    .replace(/-+/g, '-')
+    .replace(/^-|-$/g, '');
+}
+
+// The dataset lower-cases organizations ("google"); the data files use the
+// organization's own spelling.
+const ORGANIZATION_NAMES = {
+  ai2: 'Ai2',
+  anthropic: 'Anthropic',
+  deepseek: 'DeepSeek',
+  google: 'Google',
+  ibm: 'IBM',
+  minimax: 'MiniMax',
+  nvidia: 'Nvidia',
+  openai: 'OpenAI',
+  'x-ai': 'xAI',
+  'z.ai': 'Z.ai'
+};
+
+function prettifyOrganization(organization) {
+  if (!organization) return '';
+  const known = ORGANIZATION_NAMES[organization.toLowerCase()];
+  if (known) return known;
+  return organization.replace(/(^|[\s-])\S/g, character => character.toUpperCase());
 }
 
 // Parse React Server Component response to extract JSON data
