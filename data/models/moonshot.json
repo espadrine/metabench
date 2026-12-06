@@ -412,6 +412,26 @@
           "name": "SRE-Bench",
           "score": 27.1,
           "source": "https://www.vals.ai/models/kimi_kimi-k3.1-pro"
+        },
+        {
+          "name": "DeepSWE",
+          "score": 77.9,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 73.3,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 35.7,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "AI SWE (FMR-Bench)",
+          "score": 58.6,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
         }
       ]
     },
@@ -1465,12 +1485,12 @@
         },
         {
           "name": "FinSearchComp-T3",
-          "score": 64.0,
+          "score": 64,
           "source": "https://longcat.ai/blog/longcat-2.5/"
         },
         {
           "name": "FrontierScience Research",
-          "score": 70.0,
+          "score": 70,
           "source": "https://longcat.ai/blog/longcat-2.5/"
         },
         {
@@ -1520,12 +1540,12 @@
         },
         {
           "name": "VideoMME",
-          "score": 90.0,
+          "score": 90,
           "source": "https://longcat.ai/blog/longcat-2.5/"
         },
         {
           "name": "Vision2Web",
-          "score": 79.0,
+          "score": 79,
           "source": "https://longcat.ai/blog/longcat-2.5/"
         }
       ]

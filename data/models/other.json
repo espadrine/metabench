@@ -1,6 +1,119 @@
 {
   "models": [
     {
+      "name": "Amazon Ergo",
+      "company": "Other",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "release_date": "2026-12-01",
+      "capabilities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "DeepSWE",
+          "score": 74.2,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "FrontierSWE v2",
+          "score": 31.5,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 46.2,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 21.3,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 70,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "AI SWE (FMR-Bench)",
+          "score": 65.4,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 38.02,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 19.52,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 28.75,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 69.05,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 141086.34,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "BioMystery Bench",
+          "score": 64.82,
+          "source": "https://www.vals.ai/models/amazon_ergo-1.0"
+        },
+        {
+          "name": "Harvey LAB (Vals)",
+          "score": 12.08,
+          "source": "https://www.vals.ai/models/amazon_ergo-1.0"
+        },
+        {
+          "name": "Legal Research Bench",
+          "score": 33.65,
+          "source": "https://www.vals.ai/models/amazon_ergo-1.0"
+        },
+        {
+          "name": "MysteryMechanism",
+          "score": 14.87,
+          "source": "https://www.vals.ai/models/amazon_ergo-1.0"
+        },
+        {
+          "name": "Tax Agent Bench",
+          "score": 23.73,
+          "source": "https://www.vals.ai/models/amazon_ergo-1.0"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 42.93,
+          "source": "https://www.vals.ai/models/amazon_ergo-1.0"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 15.71,
+          "source": "https://www.vals.ai/models/amazon_ergo-1.0"
+        },
+        {
+          "name": "Vals Index",
+          "score": 56.24,
+          "source": "https://www.vals.ai/models/amazon_ergo-1.0"
+        }
+      ]
+    },
+    {
       "name": "Ling 3.2 Air",
       "company": "Other",
       "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
@@ -924,6 +1037,26 @@
           "name": "AA-LCR",
           "score": 78.2,
           "source": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+        },
+        {
+          "name": "DeepSWE",
+          "score": 42,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 48.5,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 1,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "AI SWE (FMR-Bench)",
+          "score": 26.4,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
         }
       ]
     },

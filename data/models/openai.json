@@ -5732,6 +5732,26 @@
           "name": "DeepBinary (estimated bounty)",
           "score": 438000,
           "source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+        },
+        {
+          "name": "DeepSWE",
+          "score": 71.2,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 68.5,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 67.9,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "AI SWE (FMR-Bench)",
+          "score": 80.8,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
         }
       ]
     },
@@ -7574,6 +7594,11 @@
           "name": "Vision2Web",
           "score": 73.5,
           "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 39.9,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         }
       ]
     },
@@ -12165,7 +12190,7 @@
         },
         {
           "name": "PaperBench",
-          "score": 80.0,
+          "score": 80,
           "source": "https://longcat.ai/blog/longcat-2.5/"
         },
         {
@@ -12207,6 +12232,26 @@
           "name": "Vision2Web",
           "score": 74.6,
           "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "DeepSWE",
+          "score": 69.2,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 47.3,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 6.3,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "AI SWE (FMR-Bench)",
+          "score": 55.3,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
         }
       ]
     },

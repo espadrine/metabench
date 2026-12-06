@@ -875,6 +875,21 @@
           "name": "PatchEval",
           "score": 77.8,
           "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "DeepSWE",
+          "score": 56.6,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 1,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "AI SWE (FMR-Bench)",
+          "score": 28.1,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
         }
       ]
     },

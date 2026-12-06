@@ -935,6 +935,21 @@
           "name": "Vals Index",
           "score": 54.29,
           "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-small"
+        },
+        {
+          "name": "DeepSWE",
+          "score": 67.3,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 2.9,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "AI SWE (FMR-Bench)",
+          "score": 51.3,
+          "source": "https://www.aboutamazon.com/amazon-ergo"
         }
       ]
     },
