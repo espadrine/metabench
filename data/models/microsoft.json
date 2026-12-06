@@ -1,6 +1,40 @@
 {
   "models": [
     {
+      "name": "MAI Code 2",
+      "company": "Microsoft",
+      "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
+      "release_date": "2026-11-17",
+      "capabilities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": []
+    },
+    {
+      "name": "MAI Code 2 Flash",
+      "company": "Microsoft",
+      "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
+      "release_date": "2026-11-17",
+      "capabilities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": []
+    },
+    {
       "name": "MAI-Thinking-1",
       "company": "Microsoft",
       "url": "https://microsoft.ai/news/introducing-mai-thinking-1/",
