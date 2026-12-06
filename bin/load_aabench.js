@@ -472,6 +472,7 @@ function findModel(aaModelName, models) {
 const modelNameFromAA = {
   // AABench name: Our data name
   // Append the latest at the top.
+  "MiniMax-M4": "MiniMax M4",
   "Amazon Ergo": "Amazon Ergo",
   "Ling-3.2-air": "Ling 3.2 Air",
   "GLM-5.4 (Max)": "GLM-5.4",

@@ -1,6 +1,101 @@
 {
   "models": [
     {
+      "name": "MiniMax M4",
+      "company": "MiniMax",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "release_date": "2026-12-04",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Size",
+          "score": 2740,
+          "source": "https://github.com/MiniMax-AI/MiniMax-M4"
+        },
+        {
+          "name": "Active parameters",
+          "score": 66,
+          "source": "https://github.com/MiniMax-AI/MiniMax-M4"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 46.7,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 43.33,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 32.92,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 81.45,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 70.59,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 148699.11,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Harvey LAB (Vals)",
+          "score": 12.08,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "Legal Research Bench",
+          "score": 42.79,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "SWE-bench Multimodal",
+          "score": 58.54,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "Tax Agent Bench",
+          "score": 44.51,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 44.95,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 40,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "Vals Index",
+          "score": 61.65,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        }
+      ]
+    },
+    {
       "name": "MiniMax M3.1 Flash",
       "company": "MiniMax",
       "url": "https://x.com/MiniMax_AI/status/2112150867868541221",
