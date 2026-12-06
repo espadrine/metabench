@@ -1,6 +1,101 @@
 {
   "models": [
     {
+      "name": "Qwen4-35B-A3B",
+      "company": "Alibaba",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "release_date": "2026-12-03",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Size",
+          "score": 35,
+          "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        },
+        {
+          "name": "Active parameters",
+          "score": 3,
+          "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        },
+        {
+          "name": "DeepSWE",
+          "score": 61.8,
+          "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        },
+        {
+          "name": "GPQA Diamond",
+          "score": 86.9,
+          "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 21.2,
+          "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        }
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B xhigh",
+      "company": "Alibaba",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "release_date": "2026-12-03",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 24.71,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 5.24,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 16.06,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 76.3,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 57.89,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 205074.92,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        }
+      ]
+    },
+    {
       "name": "Qwen3.8-Max-0902",
       "company": "Alibaba",
       "url": "https://x.com/Alibaba_Qwen/status/2094968708288680276",
