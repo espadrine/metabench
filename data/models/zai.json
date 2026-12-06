@@ -1,6 +1,70 @@
 {
   "models": [
     {
+      "name": "GLM-5.4",
+      "company": "Z.ai",
+      "url": "https://z.ai/blog/glm-5.4",
+      "release_date": "2026-11-23",
+      "capabilities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 1.4,
+          "source": "https://docs.z.ai/guides/overview/pricing"
+        },
+        {
+          "name": "Output cost",
+          "score": 4.4,
+          "source": "https://docs.z.ai/guides/overview/pricing"
+        },
+        {
+          "name": "Size",
+          "score": 750,
+          "source": "https://z.ai/blog/glm-5.4"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 41.68,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 24.76,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 28.24,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 79.42,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 69.37,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 79372.86,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        }
+      ]
+    },
+    {
       "name": "GLM-5.3-Flash",
       "company": "Z.ai",
       "url": "https://z.ai/blog/glm-5.3-flash",
@@ -1532,7 +1596,7 @@
         },
         {
           "name": "BrowseComp",
-          "score": 81.0,
+          "score": 81,
           "source": "https://longcat.ai/blog/longcat-2.5/"
         },
         {
@@ -1547,7 +1611,7 @@
         },
         {
           "name": "FrontierScience Research",
-          "score": 75.0,
+          "score": 75,
           "source": "https://longcat.ai/blog/longcat-2.5/"
         },
         {

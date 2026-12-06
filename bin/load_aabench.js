@@ -472,6 +472,7 @@ function findModel(aaModelName, models) {
 const modelNameFromAA = {
   // AABench name: Our data name
   // Append the latest at the top.
+  "GLM-5.4 (Max)": "GLM-5.4",
   "Inkling 2 Mini": "Inkling 2 Mini",
   "Gemini 4 Neon (High)": "Gemini 4 Neon",
   "Gemini 4 Neon (Xhigh)": "Gemini 4 Neon xhigh",
