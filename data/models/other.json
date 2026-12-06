@@ -1,6 +1,67 @@
 {
   "models": [
     {
+      "name": "FLUNG 8B",
+      "company": "Other",
+      "url": "https://bfl.ai/research/flung",
+      "release_date": "2026-12-04",
+      "capabilities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Size",
+          "score": 8,
+          "source": "https://bfl.ai/research/flung"
+        },
+        {
+          "name": "GSM8K",
+          "score": 88.9,
+          "source": "https://bfl.ai/research/flung"
+        },
+        {
+          "name": "MATH",
+          "score": 51.0,
+          "source": "https://bfl.ai/research/flung"
+        },
+        {
+          "name": "HumanEval",
+          "score": 71.7,
+          "source": "https://bfl.ai/research/flung"
+        },
+        {
+          "name": "HumanEval Plus",
+          "score": 67.1,
+          "source": "https://bfl.ai/research/flung"
+        },
+        {
+          "name": "MBPP",
+          "score": 57.7,
+          "source": "https://bfl.ai/research/flung"
+        },
+        {
+          "name": "MBPP Plus",
+          "score": 62.7,
+          "source": "https://bfl.ai/research/flung"
+        },
+        {
+          "name": "IFEval",
+          "score": 76.3,
+          "source": "https://bfl.ai/research/flung"
+        },
+        {
+          "name": "MT-Bench",
+          "score": 5.78,
+          "source": "https://bfl.ai/research/flung"
+        }
+      ]
+    },
+    {
       "name": "Recursive Flint 1.1",
       "company": "Other",
       "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
