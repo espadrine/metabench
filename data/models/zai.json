@@ -61,6 +61,36 @@
           "name": "AA Output Tokens per Task",
           "score": 79372.86,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "IOI",
+          "score": 66.72,
+          "source": "https://www.vals.ai/models/zai_glm-5.4"
+        },
+        {
+          "name": "Harvey LAB (Vals)",
+          "score": 10,
+          "source": "https://www.vals.ai/models/zai_glm-5.4"
+        },
+        {
+          "name": "Legal Research Bench",
+          "score": 49.04,
+          "source": "https://www.vals.ai/models/zai_glm-5.4"
+        },
+        {
+          "name": "Tax Agent Bench",
+          "score": 42.16,
+          "source": "https://www.vals.ai/models/zai_glm-5.4"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 41.92,
+          "source": "https://www.vals.ai/models/zai_glm-5.4"
+        },
+        {
+          "name": "Vals Index",
+          "score": 56.17,
+          "source": "https://www.vals.ai/models/zai_glm-5.4"
         }
       ]
     },

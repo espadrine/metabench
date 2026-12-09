@@ -92,6 +92,66 @@
           "name": "Vals Index",
           "score": 61.65,
           "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "BioMystery Bench",
+          "score": 67.78,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "CyberBench",
+          "score": 71.96,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "LegalBench",
+          "score": 83.81,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "MedCode",
+          "score": 46.7,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "MedScribe",
+          "score": 88.65,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "MysteryMechanism",
+          "score": 22.07,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "ProgramBench",
+          "score": 1.5,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "SAGE",
+          "score": 85.84,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "SkillsBench",
+          "score": 57.99,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "Public Benefits Bench",
+          "score": 72.06,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "SRE-Bench",
+          "score": 11.07,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "ProofBench",
+          "score": 89,
+          "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
         }
       ]
     },

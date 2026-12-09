@@ -4145,6 +4145,36 @@
           "name": "ArtificialAnalysis Intelligence Index",
           "score": 28,
           "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "Personal Superintelligence Index",
+          "score": 37.8,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "Agent Arena Index",
+          "score": 1100,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 12.6,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "ArtificialAnalysis Coding Agent Index",
+          "score": 26,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "Arena-3D (Elo)",
+          "score": 1586,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "Vals Index",
+          "score": 50.3,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
         }
       ]
     },

@@ -1,6 +1,127 @@
 {
   "models": [
     {
+      "name": "Muse Ember 1.1",
+      "company": "Meta",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "release_date": "2026-12-08",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 0.07,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "Output cost",
+          "score": 0.35,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 42.2,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "Agents' Last Exam v1.1",
+          "score": 66.4,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "Personal Superintelligence Index",
+          "score": 50.6,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "Agent Arena Index",
+          "score": 1125,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 54,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "ArtificialAnalysis Coding Agent Index",
+          "score": 46,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 29.7,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "Arena-3D (Elo)",
+          "score": 1690,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 27.4,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "OSWorld 2.1",
+          "score": 75.7,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "OSWorld 2.1 (strict pass rate)",
+          "score": 39.1,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 41,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "Vals Index",
+          "score": 61.7,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 40.76,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 27.14,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 29.73,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 71.59,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 95920.33,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        }
+      ]
+    },
+    {
       "name": "Muse Ember",
       "company": "Meta",
       "url": "https://research.meta.ai/blog/muse-ember",
@@ -138,6 +259,41 @@
           "name": "Vals Index",
           "score": 58.07,
           "source": "https://www.vals.ai/models/meta_muse-ember"
+        },
+        {
+          "name": "Personal Superintelligence Index",
+          "score": 46.7,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "Agent Arena Index",
+          "score": 1098,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 41.9,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "ArtificialAnalysis Coding Agent Index",
+          "score": 40,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 27,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "Arena-3D (Elo)",
+          "score": 1577,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "Vals Index",
+          "score": 58.1,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
         }
       ]
     },

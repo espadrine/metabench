@@ -974,6 +974,26 @@
           "name": "ArtificialAnalysis Intelligence Index",
           "score": 36,
           "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 33.3,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "ArtificialAnalysis Coding Agent Index",
+          "score": 30,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 37,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "Vals Index",
+          "score": 57,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
         }
       ]
     },
@@ -1167,6 +1187,16 @@
           "name": "LMArena Text",
           "score": 1398,
           "source": "https://lmarena.ai/"
+        },
+        {
+          "name": "Agent Arena Index",
+          "score": 1103,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "Arena-3D (Elo)",
+          "score": 1630,
+          "source": "https://research.meta.ai/blog/muse-ember-1-1"
         }
       ]
     },

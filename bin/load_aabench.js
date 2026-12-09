@@ -465,11 +465,12 @@ function findModel(aaModelName, models) {
 const modelNameFromAA = {
   // AABench name: Our data name
   // Append the latest at the top.
+  "Muse Ember 1.1 (Max)": "Muse Ember 1.1",
   "Hy3": "Hy3",
   "Tencent Hy4": "Hy4",
   "Qwen4 Max": "Qwen4-Max",
   "Qwen4 35B A3B (Xhigh)": "Qwen4-35B-A3B xhigh",
-  "MiniMax-M4": "MiniMax M4",
+  "MiniMax-M4 (Max)": "MiniMax M4",
   "Amazon Ergo": "Amazon Ergo",
   "Ling-3.2-air": "Ling 3.2 Air",
   "GLM-5.4 (Max)": "GLM-5.4",
