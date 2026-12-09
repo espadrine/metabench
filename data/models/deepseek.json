@@ -1350,6 +1350,11 @@
           "name": "Vision2Web",
           "score": 79.2,
           "source": "https://longcat.ai/blog/longcat-2.5/"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1463,
+          "source": "https://lmarena.ai/"
         }
       ]
     },

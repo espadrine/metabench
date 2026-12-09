@@ -557,6 +557,11 @@
           "name": "BuddyVQA Atlas (without tools, internal)",
           "score": 72.2,
           "source": "https://huggingface.co/tencent/Hy4"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1459,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -4647,6 +4652,11 @@
           "name": "Terminal-Bench 2.0",
           "score": 40.45,
           "source": "https://www.vals.ai/models/kimi_kimi-k2.5-thinking"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1445,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -5717,6 +5727,11 @@
           "name": "AA-Omniscience Index",
           "score": -26.58,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1380,
+          "source": "https://lmarena.ai/"
         }
       ]
     },

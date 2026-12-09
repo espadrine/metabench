@@ -266,6 +266,11 @@
           "name": "FrontierCode 2.0",
           "score": 28.88,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1401,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -650,6 +655,11 @@
           "name": "Terminal-Bench-Science 0.1",
           "score": 6.19,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1430,
+          "source": "https://lmarena.ai/"
         }
       ]
     },

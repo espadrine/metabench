@@ -204,6 +204,11 @@
           "name": "Vals Index",
           "score": 66.36,
           "source": "https://www.vals.ai/models/openai_gpt-6.2-astra"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1413,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -779,6 +784,11 @@
           "name": "SEC-bench Pro",
           "score": 88.3,
           "source": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1414,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -1261,6 +1271,11 @@
           "name": "Humanity's Last Exam Diamond",
           "score": 47.3,
           "source": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1426,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -2220,6 +2235,11 @@
           "name": "BuddyVQA Atlas (without tools, internal)",
           "score": 72,
           "source": "https://huggingface.co/tencent/Hy4"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1446,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -2983,6 +3003,11 @@
           "name": "FrontierCode 2.0",
           "score": 35.58,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1398,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -4175,6 +4200,11 @@
           "name": "Vals Index",
           "score": 50.3,
           "source": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1391,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -5942,6 +5972,11 @@
           "name": "AI SWE (FMR-Bench)",
           "score": 80.8,
           "source": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1441,
+          "source": "https://lmarena.ai/"
         }
       ]
     },

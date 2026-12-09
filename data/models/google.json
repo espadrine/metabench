@@ -233,6 +233,11 @@
           "name": "Vals Index",
           "score": 69.23,
           "source": "https://www.vals.ai/models/google_cobalt-c-high-1p00"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1523,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -582,6 +587,11 @@
           "name": "Vals Index",
           "score": 67.07,
           "source": "https://www.vals.ai/models/google_gemini-4-hydrogen"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1502,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -996,6 +1006,11 @@
           "name": "GDPval v2 (Internal)",
           "score": 48.8,
           "source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1539,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -1529,6 +1544,11 @@
           "name": "RoboDojo Sim",
           "score": 34.2,
           "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1528,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -2252,6 +2272,11 @@
           "name": "Terminal-Bench 4.1",
           "score": 18.2,
           "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1501,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -2936,6 +2961,11 @@
           "name": "Terminal-Bench 4.0",
           "score": 13.64,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1489,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -16200,6 +16230,11 @@
           "name": "AA Output Tokens per Task",
           "score": 8893.94,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1358,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -16407,6 +16442,11 @@
           "name": "AA Output Tokens per Task",
           "score": 18737.03,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1334,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -16609,6 +16649,11 @@
           "name": "AA-Omniscience Index",
           "score": -82.88,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1291,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -17588,6 +17633,11 @@
           "name": "LegalBench",
           "score": 67.98,
           "source": "https://www.vals.ai/models/together_google/gemma-2-27b-it"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1231,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -17809,6 +17859,11 @@
           "name": "LegalBench",
           "score": 68.14,
           "source": "https://www.vals.ai/models/together_google/gemma-2-9b-it"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1207,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -17990,6 +18045,11 @@
           "name": "MMLU (es)",
           "score": 41.7,
           "source": "https://huggingface.co/mistralai/Ministral-8B-Instruct-2410"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1156,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -18580,6 +18640,11 @@
           "name": "MBPP",
           "score": 44.4,
           "source": "https://arxiv.org/abs/2408.00118"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1056,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -18781,6 +18846,11 @@
           "name": "MBPP",
           "score": 29.2,
           "source": "https://arxiv.org/abs/2408.00118"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1002,
+          "source": "https://lmarena.ai/"
         }
       ]
     },

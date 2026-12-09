@@ -231,6 +231,11 @@
           "name": "AA-3D",
           "score": 1271,
           "source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1477,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -3649,6 +3654,11 @@
           "name": "BuddyVQA Atlas (without tools, internal)",
           "score": 75.3,
           "source": "https://huggingface.co/tencent/Hy4"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1514,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -4928,6 +4938,11 @@
           "name": "BenchCAD 2.1 (with tools)",
           "score": 44.4,
           "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1512,
+          "source": "https://lmarena.ai/"
         }
       ]
     },

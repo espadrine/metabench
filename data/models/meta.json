@@ -1932,6 +1932,11 @@
           "name": "ArtificialAnalysis Intelligence Index",
           "score": 37,
           "source": "https://research.meta.ai/blog/muse-ember"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1493,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -2825,6 +2830,11 @@
           "name": "Terminal-Bench 4.0",
           "score": 7.07,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1484,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -4206,6 +4216,11 @@
           "name": "LiveCodeBench",
           "score": 36.34,
           "source": "https://www.vals.ai/models/together_meta-llama/Llama-3.3-70B-Instruct-Turbo"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1274,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -4689,6 +4704,11 @@
           "name": "Global MMLU",
           "score": 46.8,
           "source": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1110,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -4826,6 +4846,11 @@
           "name": "AA-Omniscience Index",
           "score": -54.7,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1055,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -5496,6 +5521,11 @@
           "name": "AA-Omniscience Index",
           "score": -43.1,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1261,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -5868,6 +5898,11 @@
           "name": "GDPval-AA",
           "score": -376.9,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1187,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -5955,6 +5990,11 @@
           "name": "AA-Omniscience Index",
           "score": -54.32,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1221,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -6097,6 +6137,11 @@
           "name": "AA-Omniscience Index",
           "score": -70.12,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1166,
+          "source": "https://lmarena.ai/"
         }
       ]
     },

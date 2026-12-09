@@ -1808,6 +1808,11 @@
           "name": "TenureTrail (internal)",
           "score": 46,
           "source": "https://huggingface.co/tencent/Hy4"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1475,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
