@@ -8063,6 +8063,236 @@
           "name": "RULER 128K",
           "score": 87.11,
           "source": "https://huggingface.co/LiquidAI/LFM3-1.7B"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 29.2,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 0,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "SWE-Atlas-QnA",
+          "score": 8.06,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "SWE-bench Pro",
+          "score": 33.8,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "DeepSWE",
+          "score": 0,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "NL2Repo",
+          "score": 19.7,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "SkillsBench",
+          "score": 8.37,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "Toolathlon-Verified",
+          "score": 26.85,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "Claw-Eval",
+          "score": 47.1,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 6.87,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "EnterpriseOps-Gym",
+          "score": 27.73,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "Agents' Last Exam (CLI)",
+          "score": 1.28,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "DeepPlanning",
+          "score": 23.13,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "WorkBuddy-Bench",
+          "score": 32.4,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "WorkSpaceBench",
+          "score": 38.66,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "BankerToolBench",
+          "score": 16.74,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "OfficeQA Pro v2",
+          "score": 1.11,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "SpreadSheetBench",
+          "score": 0.93,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "GDPval",
+          "score": 55.27,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "JobBench",
+          "score": 2.16,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "JobBench-easy",
+          "score": 19.41,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "APEX-Agents",
+          "score": 8.33,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "FinFIRST",
+          "score": 1.28,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "Harvey LAB v1.1",
+          "score": 2.25,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "DRACO",
+          "score": 29.51,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "BrowseComp (zh)",
+          "score": 42.27,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "BrowseComp",
+          "score": 27.77,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "xbench-DeepSearch",
+          "score": 30.09,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "Humanity's Last Exam (with tools)",
+          "score": 31.12,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "DeepResearchBench II",
+          "score": 30.38,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "ResearchRubrics",
+          "score": 43.92,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "Frontier Finance",
+          "score": 27.6,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "GPQA Diamond",
+          "score": 81.7,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "AIME 2026",
+          "score": 88.2,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "HMMT Feb 2026",
+          "score": 70.8,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "IMO 2026",
+          "score": 69.5,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "LiveCodeBench",
+          "score": 69.29,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "SciCode",
+          "score": 32.7,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "AA-LCR",
+          "score": 70.28,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "MLCR",
+          "score": 73.17,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "JobBench (CodeBuddy Code)",
+          "score": 1.23,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "JobBench (DeepSeek Harness)",
+          "score": 1.68,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "BrowseComp (CodeBuddy Code)",
+          "score": 15.57,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "BrowseComp (DeepSeek Harness)",
+          "score": 26.09,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "DRACO (CodeBuddy Code)",
+          "score": 28.32,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        },
+        {
+          "name": "DRACO (DeepSeek Harness)",
+          "score": 31.09,
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
         }
       ]
     },

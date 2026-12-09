@@ -465,6 +465,7 @@ function findModel(aaModelName, models) {
 const modelNameFromAA = {
   // AABench name: Our data name
   // Append the latest at the top.
+  "Nanbeige4.3-3B": "Nanbeige 4.3-3B",
   "Muse Ember 1.1 (Max)": "Muse Ember 1.1",
   "Hy3": "Hy3",
   "Tencent Hy4": "Hy4",
