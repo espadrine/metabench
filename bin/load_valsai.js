@@ -487,6 +487,7 @@ const benchNameFromVals = {
 // When no entry exists, the provider prefix and a trailing date are stripped
 // from the key, and the remainder is compared against our model names.
 const modelNameFromVals = {
+  "openai/gpt-6.3-astra": "GPT-6.3 Astra",
   "tencent/hy4": "Hy4",
   "alibaba/qwen4-max": "Qwen4-Max",
   "minimax/MiniMax-M4": "MiniMax M4",

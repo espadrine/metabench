@@ -320,7 +320,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1858.34,
+          "score": 1859.96,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -340,12 +340,12 @@
         },
         {
           "name": "Vals Index",
-          "score": 60.88,
+          "score": 61.15,
           "source": "https://www.vals.ai/models/kimi_kimi-k3.1-pro"
         },
         {
           "name": "Legal Research Bench",
-          "score": 37.5,
+          "score": 42.79,
           "source": "https://www.vals.ai/models/kimi_kimi-k3.1-pro"
         },
         {
@@ -1005,7 +1005,7 @@
         },
         {
           "name": "Vals Index",
-          "score": 50.95,
+          "score": 51.15,
           "source": "https://www.vals.ai/models/kimi_kimi-k3"
         },
         {
@@ -1015,7 +1015,7 @@
         },
         {
           "name": "Legal Research Bench",
-          "score": 46.15,
+          "score": 52.89,
           "source": "https://www.vals.ai/models/kimi_kimi-k3"
         },
         {

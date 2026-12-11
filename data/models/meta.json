@@ -118,6 +118,21 @@
           "name": "AA Output Tokens per Task",
           "score": 95920.33,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Harvey LAB (Vals)",
+          "score": 27.92,
+          "source": "https://www.vals.ai/models/meta_muse-ember-1-1"
+        },
+        {
+          "name": "Tax Agent Bench",
+          "score": 34.13,
+          "source": "https://www.vals.ai/models/meta_muse-ember-1-1"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 45.96,
+          "source": "https://www.vals.ai/models/meta_muse-ember-1-1"
         }
       ]
     },
@@ -242,7 +257,7 @@
         },
         {
           "name": "Legal Research Bench",
-          "score": 49.04,
+          "score": 51.44,
           "source": "https://www.vals.ai/models/meta_muse-ember"
         },
         {
@@ -257,7 +272,7 @@
         },
         {
           "name": "Vals Index",
-          "score": 58.07,
+          "score": 58.41,
           "source": "https://www.vals.ai/models/meta_muse-ember"
         },
         {
@@ -1466,12 +1481,12 @@
         },
         {
           "name": "Vals Index",
-          "score": 62.93,
+          "score": 63.27,
           "source": "https://www.vals.ai/models/meta_muse-wonder"
         },
         {
           "name": "Legal Research Bench",
-          "score": 50.48,
+          "score": 56.25,
           "source": "https://www.vals.ai/models/meta_muse-wonder"
         },
         {
@@ -1740,7 +1755,7 @@
         },
         {
           "name": "Legal Research Bench",
-          "score": 55.29,
+          "score": 59.62,
           "source": "https://www.vals.ai/models/meta_muse_spark_1_3_max"
         },
         {
@@ -3134,6 +3149,96 @@
           "name": "Terminal-Bench 4.0",
           "score": 6.06,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Time Horizon Index: KSP",
+          "score": 1.67,
+          "source": "https://www.vals.ai/models/meta_muse-spark-1.1"
+        },
+        {
+          "name": "LegalBench",
+          "score": 84.98,
+          "source": "https://www.vals.ai/models/meta_muse-spark-1.1"
+        },
+        {
+          "name": "MedScribe",
+          "score": 88.89,
+          "source": "https://www.vals.ai/models/meta_muse-spark-1.1"
+        },
+        {
+          "name": "SkillsBench",
+          "score": 59.19,
+          "source": "https://www.vals.ai/models/meta_muse-spark-1.1"
+        },
+        {
+          "name": "Public Benefits Bench",
+          "score": 61.3,
+          "source": "https://www.vals.ai/models/meta_muse-spark-1.1"
+        },
+        {
+          "name": "Vals Multimodal Index",
+          "score": 66.74,
+          "source": "https://www.vals.ai/models/meta_muse-spark-1.1"
+        },
+        {
+          "name": "Finance Agent v2",
+          "score": 57.21,
+          "source": "https://www.vals.ai/models/meta_muse-spark-1.1"
+        },
+        {
+          "name": "EMB",
+          "score": 56.36,
+          "source": "https://www.vals.ai/models/meta_muse-spark-1.1"
+        },
+        {
+          "name": "CorpFin",
+          "score": 71.29,
+          "source": "https://www.vals.ai/models/meta_muse-spark-1.1"
+        },
+        {
+          "name": "MortgageTax",
+          "score": 66.14,
+          "source": "https://www.vals.ai/models/meta_muse-spark-1.1"
+        },
+        {
+          "name": "TaxEval",
+          "score": 79.72,
+          "source": "https://www.vals.ai/models/meta_muse-spark-1.1"
+        },
+        {
+          "name": "GPQA Diamond",
+          "score": 91.16,
+          "source": "https://www.vals.ai/models/meta_muse-spark-1.1"
+        },
+        {
+          "name": "MMLU-Pro",
+          "score": 88.73,
+          "source": "https://www.vals.ai/models/meta_muse-spark-1.1"
+        },
+        {
+          "name": "MMMU",
+          "score": 86.59,
+          "source": "https://www.vals.ai/models/meta_muse-spark-1.1"
+        },
+        {
+          "name": "Code Migration",
+          "score": 31.12,
+          "source": "https://www.vals.ai/models/meta_muse-spark-1.1"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 69.29,
+          "source": "https://www.vals.ai/models/meta_muse-spark-1.1"
+        },
+        {
+          "name": "SWE-bench Verified",
+          "score": 82,
+          "source": "https://www.vals.ai/models/meta_muse-spark-1.1"
+        },
+        {
+          "name": "LiveCodeBench",
+          "score": 85.91,
+          "source": "https://www.vals.ai/models/meta_muse-spark-1.1"
         }
       ]
     },

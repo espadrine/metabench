@@ -144,12 +144,12 @@
         },
         {
           "name": "Vals Index",
-          "score": 59.66,
+          "score": 59.7,
           "source": "https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1017"
         },
         {
           "name": "Legal Research Bench",
-          "score": 45.19,
+          "score": 50.96,
           "source": "https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1017"
         },
         {
@@ -1845,7 +1845,7 @@
         },
         {
           "name": "Legal Research Bench",
-          "score": 40.87,
+          "score": 46.64,
           "source": "https://www.vals.ai/models/deepseek_deepseek-v4-pro-0813"
         },
         {

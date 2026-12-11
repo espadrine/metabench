@@ -417,6 +417,36 @@
           "name": "StrongREJECT v2 (adaptive)",
           "score": 65.6,
           "source": "https://research.meta.ai/blog/muse-spark-open"
+        },
+        {
+          "name": "Harvey LAB (Vals)",
+          "score": 15.42,
+          "source": "https://www.vals.ai/models/alibaba_qwen3.8-max-0902"
+        },
+        {
+          "name": "Tax Agent Bench",
+          "score": 49.66,
+          "source": "https://www.vals.ai/models/alibaba_qwen3.8-max-0902"
+        },
+        {
+          "name": "Finance Agent v2",
+          "score": 57.87,
+          "source": "https://www.vals.ai/models/alibaba_qwen3.8-max-0902"
+        },
+        {
+          "name": "EMB",
+          "score": 71.98,
+          "source": "https://www.vals.ai/models/alibaba_qwen3.8-max-0902"
+        },
+        {
+          "name": "Vibe Code Bench 1-100",
+          "score": 24.83,
+          "source": "https://www.vals.ai/models/alibaba_qwen3.8-max-0902"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 38.89,
+          "source": "https://www.vals.ai/models/alibaba_qwen3.8-max-0902"
         }
       ]
     },

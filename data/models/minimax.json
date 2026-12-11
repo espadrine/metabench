@@ -65,7 +65,7 @@
         },
         {
           "name": "Legal Research Bench",
-          "score": 42.79,
+          "score": 49.04,
           "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
         },
         {
@@ -90,7 +90,7 @@
         },
         {
           "name": "Vals Index",
-          "score": 61.65,
+          "score": 61.9,
           "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
         },
         {
@@ -315,12 +315,12 @@
         },
         {
           "name": "Vals Index",
-          "score": 51.75,
+          "score": 51.88,
           "source": "https://www.vals.ai/models/minimax_MiniMax-M3.1-flash"
         },
         {
           "name": "Legal Research Bench",
-          "score": 34.14,
+          "score": 36.06,
           "source": "https://www.vals.ai/models/minimax_MiniMax-M3.1-flash"
         },
         {

@@ -238,6 +238,86 @@
           "name": "LMArena Text",
           "score": 1523,
           "source": "https://lmarena.ai/"
+        },
+        {
+          "name": "BioMystery Bench",
+          "score": 80,
+          "source": "https://www.vals.ai/models/google_gemini-4-neon"
+        },
+        {
+          "name": "Harvey LAB (Vals)",
+          "score": 19.58,
+          "source": "https://www.vals.ai/models/google_gemini-4-neon"
+        },
+        {
+          "name": "Legal Research Bench",
+          "score": 63.46,
+          "source": "https://www.vals.ai/models/google_gemini-4-neon"
+        },
+        {
+          "name": "MysteryMechanism",
+          "score": 45.05,
+          "source": "https://www.vals.ai/models/google_gemini-4-neon"
+        },
+        {
+          "name": "Tax Agent Bench",
+          "score": 54.89,
+          "source": "https://www.vals.ai/models/google_gemini-4-neon"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 68.57,
+          "source": "https://www.vals.ai/models/google_gemini-4-neon"
+        },
+        {
+          "name": "Vals Index",
+          "score": 69.76,
+          "source": "https://www.vals.ai/models/google_gemini-4-neon"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 61.62,
+          "source": "https://www.vals.ai/models/google_gemini-4-neon"
+        },
+        {
+          "name": "Vals Index",
+          "score": 69.8,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 61.5,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 61.2,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 44.4,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Code Migration",
+          "score": 75.8,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 70.5,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Harvey LAB-AA",
+          "score": 5.8,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Data Science (internal)",
+          "score": 45.7,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
         }
       ]
     },
@@ -570,7 +650,7 @@
         },
         {
           "name": "Legal Research Bench",
-          "score": 53.85,
+          "score": 61.06,
           "source": "https://www.vals.ai/models/google_gemini-4-hydrogen"
         },
         {
@@ -585,7 +665,7 @@
         },
         {
           "name": "Vals Index",
-          "score": 67.07,
+          "score": 67.3,
           "source": "https://www.vals.ai/models/google_gemini-4-hydrogen"
         },
         {
@@ -944,12 +1024,12 @@
         },
         {
           "name": "Vals Index",
-          "score": 68.83,
+          "score": 69.27,
           "source": "https://www.vals.ai/models/google_gemini-4-carbon"
         },
         {
           "name": "Legal Research Bench",
-          "score": 55.77,
+          "score": 63.94,
           "source": "https://www.vals.ai/models/google_gemini-4-carbon"
         },
         {
@@ -1337,7 +1417,7 @@
         },
         {
           "name": "Legal Research Bench",
-          "score": 54.81,
+          "score": 62.98,
           "source": "https://www.vals.ai/models/google_gemini-4-argon"
         },
         {
@@ -1795,7 +1875,7 @@
         },
         {
           "name": "Legal Research Bench",
-          "score": 38.94,
+          "score": 46.15,
           "source": "https://www.vals.ai/models/google_gemini-3.8-flash"
         },
         {

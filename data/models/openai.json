@@ -1,6 +1,524 @@
 {
   "models": [
     {
+      "name": "GPT-6.3 Astra",
+      "company": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "release_date": "2026-12-11",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool",
+          "image",
+          "audio"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 8,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Output cost",
+          "score": 40,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Vals Index",
+          "score": 71.7,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 64,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 67.3,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 48.4,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Code Migration",
+          "score": 89.6,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 78.9,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Harvey LAB-AA",
+          "score": 17.5,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Julius DeepFinance",
+          "score": 64.7,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Data Science (internal)",
+          "score": 51,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "KernelGen 1P",
+          "score": 60.8,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Math Research Problems (Internal)",
+          "score": 67.3,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 64.03,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 82.86,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 48.36,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 88.5,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 76.17,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 44632.86,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "BioMystery Bench",
+          "score": 79.26,
+          "source": "https://www.vals.ai/models/openai_gpt-6.3-astra"
+        },
+        {
+          "name": "IOI",
+          "score": 94.44,
+          "source": "https://www.vals.ai/models/openai_gpt-6.3-astra"
+        },
+        {
+          "name": "Harvey LAB (Vals)",
+          "score": 17.08,
+          "source": "https://www.vals.ai/models/openai_gpt-6.3-astra"
+        },
+        {
+          "name": "LegalBench",
+          "score": 89.12,
+          "source": "https://www.vals.ai/models/openai_gpt-6.3-astra"
+        },
+        {
+          "name": "Legal Research Bench",
+          "score": 58.17,
+          "source": "https://www.vals.ai/models/openai_gpt-6.3-astra"
+        },
+        {
+          "name": "MedScribe",
+          "score": 88.54,
+          "source": "https://www.vals.ai/models/openai_gpt-6.3-astra"
+        },
+        {
+          "name": "MysteryMechanism",
+          "score": 60.81,
+          "source": "https://www.vals.ai/models/openai_gpt-6.3-astra"
+        },
+        {
+          "name": "ProgramBench",
+          "score": 18.5,
+          "source": "https://www.vals.ai/models/openai_gpt-6.3-astra"
+        },
+        {
+          "name": "SAGE",
+          "score": 93.5,
+          "source": "https://www.vals.ai/models/openai_gpt-6.3-astra"
+        },
+        {
+          "name": "Public Benefits Bench",
+          "score": 65.36,
+          "source": "https://www.vals.ai/models/openai_gpt-6.3-astra"
+        },
+        {
+          "name": "SRE-Bench",
+          "score": 82.06,
+          "source": "https://www.vals.ai/models/openai_gpt-6.3-astra"
+        },
+        {
+          "name": "SWE-bench Multimodal",
+          "score": 43.13,
+          "source": "https://www.vals.ai/models/openai_gpt-6.3-astra"
+        },
+        {
+          "name": "Tax Agent Bench",
+          "score": 31.03,
+          "source": "https://www.vals.ai/models/openai_gpt-6.3-astra"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 81.43,
+          "source": "https://www.vals.ai/models/openai_gpt-6.3-astra"
+        },
+        {
+          "name": "Vals Index",
+          "score": 71.74,
+          "source": "https://www.vals.ai/models/openai_gpt-6.3-astra"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 68.69,
+          "source": "https://www.vals.ai/models/openai_gpt-6.3-astra"
+        }
+      ]
+    },
+    {
+      "name": "GPT-6.3 Astra xhigh",
+      "company": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "release_date": "2026-12-11",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool",
+          "image",
+          "audio"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 8,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Output cost",
+          "score": 40,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 62.17,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 79.05,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 44.65,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 87.75,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 74.71,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 20163.5,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        }
+      ]
+    },
+    {
+      "name": "GPT-6.3 Astra high",
+      "company": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "release_date": "2026-12-11",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool",
+          "image",
+          "audio"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 8,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Output cost",
+          "score": 40,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 61.05,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 78.1,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 44.95,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 87.17,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 74.07,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 13992.23,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        }
+      ]
+    },
+    {
+      "name": "GPT-6.3 Astra medium",
+      "company": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "release_date": "2026-12-11",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool",
+          "image",
+          "audio"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 8,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Output cost",
+          "score": 40,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 57.24,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 73.33,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 44.78,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 85.72,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 72.32,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 7939.07,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        }
+      ]
+    },
+    {
+      "name": "GPT-6.3 Astra low",
+      "company": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "release_date": "2026-12-11",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool",
+          "image",
+          "audio"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 8,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Output cost",
+          "score": 40,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 43.24,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 41.9,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 23.25,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 85.55,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 64.79,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 3127.66,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        }
+      ]
+    },
+    {
+      "name": "GPT-6.3 Astra persistent",
+      "company": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "release_date": "2026-12-11",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool",
+          "image",
+          "audio"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 8,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Output cost",
+          "score": 40,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "KernelGen 1P",
+          "score": 76.5,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "Math Research Problems (Internal)",
+          "score": 78.5,
+          "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 62.96,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 79.05,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 48.05,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 74.84,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 83469.01,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        }
+      ]
+    },
+    {
       "name": "GPT-6.2 Astra",
       "company": "OpenAI",
       "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
@@ -177,7 +695,7 @@
         },
         {
           "name": "Legal Research Bench",
-          "score": 42.79,
+          "score": 49.04,
           "source": "https://www.vals.ai/models/openai_gpt-6.2-astra"
         },
         {
@@ -202,7 +720,7 @@
         },
         {
           "name": "Vals Index",
-          "score": 66.36,
+          "score": 66.91,
           "source": "https://www.vals.ai/models/openai_gpt-6.2-astra"
         },
         {
@@ -687,7 +1205,7 @@
         },
         {
           "name": "Legal Research Bench",
-          "score": 37.02,
+          "score": 43.27,
           "source": "https://www.vals.ai/models/openai_gpt-6.2-sol"
         },
         {
@@ -712,7 +1230,7 @@
         },
         {
           "name": "Vals Index",
-          "score": 65.07,
+          "score": 65,
           "source": "https://www.vals.ai/models/openai_gpt-6.2-sol"
         },
         {
@@ -1194,12 +1712,12 @@
         },
         {
           "name": "Vals Index",
-          "score": 59.5,
+          "score": 59.84,
           "source": "https://www.vals.ai/models/openai_gpt-6.1-terra"
         },
         {
           "name": "Legal Research Bench",
-          "score": 25.96,
+          "score": 29.81,
           "source": "https://www.vals.ai/models/openai_gpt-6.1-terra"
         },
         {
@@ -1898,12 +2416,12 @@
         },
         {
           "name": "Vals Index",
-          "score": 62.26,
+          "score": 62.55,
           "source": "https://www.vals.ai/models/openai_gpt-6.1-sol"
         },
         {
           "name": "Legal Research Bench",
-          "score": 38.46,
+          "score": 44.23,
           "source": "https://www.vals.ai/models/openai_gpt-6.1-sol"
         },
         {
@@ -3683,7 +4201,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1445.81,
+          "score": 1446.36,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -3743,7 +4261,7 @@
         },
         {
           "name": "Legal Research Bench",
-          "score": 30.29,
+          "score": 35.58,
           "source": "https://www.vals.ai/models/openai_gpt-6-luna"
         },
         {
@@ -5465,7 +5983,7 @@
         },
         {
           "name": "Legal Research Bench",
-          "score": 39.42,
+          "score": 47.12,
           "source": "https://www.vals.ai/models/openai_gpt-6-astra"
         },
         {

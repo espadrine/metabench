@@ -366,6 +366,86 @@
           "name": "LMArena Text",
           "score": 1344,
           "source": "https://lmarena.ai/"
+        },
+        {
+          "name": "BioMystery Bench",
+          "score": 47.78,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-mini"
+        },
+        {
+          "name": "CyberBench",
+          "score": 74.58,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-mini"
+        },
+        {
+          "name": "IOI",
+          "score": 11.61,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-mini"
+        },
+        {
+          "name": "Harvey LAB (Vals)",
+          "score": 5,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-mini"
+        },
+        {
+          "name": "Legal Research Bench",
+          "score": 19.71,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-mini"
+        },
+        {
+          "name": "MedCode",
+          "score": 25.72,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-mini"
+        },
+        {
+          "name": "MedScribe",
+          "score": 86.37,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-mini"
+        },
+        {
+          "name": "MysteryMechanism",
+          "score": 22.97,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-mini"
+        },
+        {
+          "name": "ProgramBench",
+          "score": 0.5,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-mini"
+        },
+        {
+          "name": "SAGE",
+          "score": 85.9,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-mini"
+        },
+        {
+          "name": "SkillsBench",
+          "score": 43.24,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-mini"
+        },
+        {
+          "name": "SWE-bench Multimodal",
+          "score": 37.92,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-mini"
+        },
+        {
+          "name": "Tax Agent Bench",
+          "score": 14.12,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-mini"
+        },
+        {
+          "name": "Vals Index",
+          "score": 44.1,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-mini"
+        },
+        {
+          "name": "ProofBench",
+          "score": 18,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-mini"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 6.57,
+          "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-mini"
         }
       ]
     },
@@ -883,7 +963,7 @@
         },
         {
           "name": "Legal Research Bench",
-          "score": 46.64,
+          "score": 50.96,
           "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-small"
         },
         {
@@ -938,7 +1018,7 @@
         },
         {
           "name": "Vals Index",
-          "score": 54.29,
+          "score": 54.39,
           "source": "https://www.vals.ai/models/thinkingmachines_inkling-2-small"
         },
         {
@@ -1833,7 +1913,7 @@
         },
         {
           "name": "Vals Index",
-          "score": 28.12,
+          "score": 28.31,
           "source": "https://www.vals.ai/models/thinkingmachines_inkling"
         },
         {
@@ -1843,7 +1923,7 @@
         },
         {
           "name": "Legal Research Bench",
-          "score": 28.37,
+          "score": 33.17,
           "source": "https://www.vals.ai/models/thinkingmachines_inkling"
         },
         {

@@ -607,7 +607,7 @@
         },
         {
           "name": "Legal Research Bench",
-          "score": 33.65,
+          "score": 39.42,
           "source": "https://www.vals.ai/models/amazon_ergo-1.0"
         },
         {
@@ -632,7 +632,7 @@
         },
         {
           "name": "Vals Index",
-          "score": 56.24,
+          "score": 56.59,
           "source": "https://www.vals.ai/models/amazon_ergo-1.0"
         }
       ]
@@ -1333,12 +1333,12 @@
         },
         {
           "name": "Vals Index",
-          "score": 41.38,
+          "score": 41.57,
           "source": "https://www.vals.ai/models/inception_mercury-3"
         },
         {
           "name": "Legal Research Bench",
-          "score": 28.85,
+          "score": 33.65,
           "source": "https://www.vals.ai/models/inception_mercury-3"
         },
         {
