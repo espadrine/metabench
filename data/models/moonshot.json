@@ -562,6 +562,21 @@
           "name": "LMArena Text",
           "score": 1459,
           "source": "https://lmarena.ai/"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 68.2,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "SWE-sweep",
+          "score": 2.9,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "THU-ResearchMath",
+          "score": 53.9,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
         }
       ]
     },

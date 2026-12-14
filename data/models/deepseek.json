@@ -1,6 +1,70 @@
 {
   "models": [
     {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "company": "DeepSeek",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "release_date": "2026-12-14",
+      "capabilities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Input cost",
+          "score": 0.3,
+          "source": "https://api-docs.deepseek.com/quick_start/pricing"
+        },
+        {
+          "name": "Output cost",
+          "score": 1.2,
+          "source": "https://api-docs.deepseek.com/quick_start/pricing"
+        },
+        {
+          "name": "Size",
+          "score": 763,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "Active parameters",
+          "score": 16,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 61.1,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 46.5,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "SWE-sweep",
+          "score": 13.1,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "OSWorld 2.1",
+          "score": 83.3,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "THU-ResearchMath",
+          "score": 65.7,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        }
+      ]
+    },
+    {
       "name": "DeepSeek V4.1 Flash 1017",
       "company": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news261017",
@@ -856,6 +920,31 @@
           "name": "BuddyVQA Atlas (without tools, internal)",
           "score": 43.7,
           "source": "https://huggingface.co/tencent/Hy4"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 39.2,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 11.3,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "SWE-sweep",
+          "score": 4.9,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "OSWorld 2.1",
+          "score": 74.9,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "THU-ResearchMath",
+          "score": 42.7,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
         }
       ]
     },

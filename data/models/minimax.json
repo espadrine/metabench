@@ -152,6 +152,31 @@
           "name": "ProofBench",
           "score": 89,
           "source": "https://www.vals.ai/models/minimax_MiniMax-M4"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 56.6,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 42.9,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "SWE-sweep",
+          "score": 3.9,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "OSWorld 2.1",
+          "score": 80,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "THU-ResearchMath",
+          "score": 44.3,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
         }
       ]
     },

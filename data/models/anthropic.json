@@ -3749,6 +3749,11 @@
           "name": "Data Science (internal)",
           "score": 38.9,
           "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "THU-ResearchMath",
+          "score": 81.3,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
         }
       ]
     },

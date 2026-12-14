@@ -1307,6 +1307,26 @@
           "name": "LMArena Text",
           "score": 1414,
           "source": "https://lmarena.ai/"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 67.1,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "SWE-sweep",
+          "score": 11.6,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "OSWorld 2.1",
+          "score": 75.5,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "THU-ResearchMath",
+          "score": 86.2,
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
         }
       ]
     },
