@@ -634,6 +634,61 @@
           "name": "Vals Index",
           "score": 56.59,
           "source": "https://www.vals.ai/models/amazon_ergo-1.0"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 38,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "AA-Briefcase v1.1 (rubric)",
+          "score": 56.5,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 69,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 16.2,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 28.8,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 49,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 19.5,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "CritPt v2 (Hard)",
+          "score": 38,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "AA-Omniscience Accuracy",
+          "score": 34,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "AA-Omniscience Non-Hallucination Rate",
+          "score": 77.4,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "Humanity's Last Exam Diamond",
+          "score": 20.5,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
         }
       ]
     },
@@ -1875,7 +1930,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": -393.82,
+          "score": -394.06,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         }
       ]

@@ -1038,8 +1038,63 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1403,
+          "score": 1402,
           "source": "https://lmarena.ai/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 30.7,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "AA-Briefcase v1.1 (rubric)",
+          "score": 51.4,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 45.6,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 25.2,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 25.4,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 13.6,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 5.7,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "CritPt v2 (Hard)",
+          "score": 35,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "AA-Omniscience Accuracy",
+          "score": 33.8,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "AA-Omniscience Non-Hallucination Rate",
+          "score": 73.3,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "Humanity's Last Exam Diamond",
+          "score": 28.7,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
         }
       ]
     },
@@ -1328,7 +1383,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1135.87,
+          "score": 1135.63,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -1868,7 +1923,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1444,
+          "score": 1443,
           "source": "https://lmarena.ai/"
         },
         {
@@ -1888,7 +1943,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1083.7,
+          "score": 1083.32,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {

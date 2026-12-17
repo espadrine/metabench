@@ -92,6 +92,61 @@
           "name": "AA Output Tokens per Task",
           "score": 205074.92,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 24.7,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "AA-Briefcase v1.1 (rubric)",
+          "score": 49.4,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 57.9,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 15.6,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 16.1,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 21.2,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 5.2,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "CritPt v2 (Hard)",
+          "score": 13.5,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "AA-Omniscience Accuracy",
+          "score": 18.9,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "AA-Omniscience Non-Hallucination Rate",
+          "score": 79.6,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "Humanity's Last Exam Diamond",
+          "score": 11.1,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
         }
       ]
     },
@@ -165,7 +220,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1809.72,
+          "score": 1808.9,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -655,7 +710,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1640.2,
+          "score": 1639.16,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -682,6 +737,61 @@
           "name": "FrontierCode 2.0",
           "score": 27.14,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 28.2,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "AA-Briefcase v1.1 (rubric)",
+          "score": 53.2,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 55.9,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 15.6,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 27.1,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 24.2,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 7.1,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "CritPt v2 (Hard)",
+          "score": 24.5,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "AA-Omniscience Accuracy",
+          "score": 23.5,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "AA-Omniscience Non-Hallucination Rate",
+          "score": 53.2,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "Humanity's Last Exam Diamond",
+          "score": 16.3,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
         }
       ]
     },
@@ -925,7 +1035,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1430.36,
+          "score": 1430.16,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -1555,7 +1665,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1393.6,
+          "score": 1393.61,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -1675,7 +1785,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1369.34,
+          "score": 1369.31,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -1800,7 +1910,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1084.85,
+          "score": 1084.67,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -2225,7 +2335,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1615.32,
+          "score": 1614.79,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -2245,7 +2355,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1485,
+          "score": 1486,
           "source": "https://lmarena.ai/"
         },
         {
@@ -3160,7 +3270,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 777.47,
+          "score": 777.25,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -3745,7 +3855,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1137.42,
+          "score": 1137.14,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -4580,7 +4690,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 995.63,
+          "score": 995.18,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -5250,7 +5360,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 901.86,
+          "score": 901.67,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -6570,7 +6680,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 999.68,
+          "score": 999.5,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -10086,7 +10196,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 803.5,
+          "score": 803.28,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -10323,7 +10433,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 524.09,
+          "score": 523.86,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -10642,7 +10752,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1401,
+          "score": 1400,
           "source": "https://lmarena.ai/"
         },
         {
@@ -11878,7 +11988,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 138.3,
+          "score": 138.06,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -12380,7 +12490,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1356,
+          "score": 1357,
           "source": "https://lmarena.ai/"
         },
         {
@@ -13443,7 +13553,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": -14.52,
+          "score": -14.76,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {

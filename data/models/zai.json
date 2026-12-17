@@ -263,7 +263,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1651,
+          "score": 1649.45,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -288,7 +288,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1472,
+          "score": 1470,
           "source": "https://lmarena.ai/"
         },
         {
@@ -740,6 +740,46 @@
           "name": "PatchEval",
           "score": 74.8,
           "source": "https://thinkingmachines.ai/model-card/inkling-2-small/"
+        },
+        {
+          "name": "ArtificialAnalysis Coding Agent Index",
+          "score": 36.8,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "Terminal-Bench 4.1 (Mistral Vibe)",
+          "score": 34.3,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "SWE-Atlas-QnA",
+          "score": 57.3,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "FrontierCode 2.0 (Mistral Vibe)",
+          "score": 18.8,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "ArtificialAnalysis Cyber Index",
+          "score": 49.9,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "CWE-Bench-AA",
+          "score": 55.8,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "DeepsecBench-AA (F2)",
+          "score": 19.9,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        },
+        {
+          "name": "CyberGym-E2E-AA",
+          "score": 74,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
         }
       ]
     },
@@ -926,7 +966,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1657.49,
+          "score": 1658.58,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -1813,6 +1853,101 @@
           "name": "LMArena Text",
           "score": 1475,
           "source": "https://lmarena.ai/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 31.3,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "AA-Briefcase v1.1 (rubric)",
+          "score": 49.9,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "AA-AutomationBench Partial Score",
+          "score": 62.2,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 11.2,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 21.6,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 40.9,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 9.5,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "CritPt v2 (Hard)",
+          "score": 33.5,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "AA-Omniscience Accuracy",
+          "score": 32.3,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "AA-Omniscience Non-Hallucination Rate",
+          "score": 61.1,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "Humanity's Last Exam Diamond",
+          "score": 17.9,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "ArtificialAnalysis Coding Agent Index",
+          "score": 40.1,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "Terminal-Bench 4.1 (OpenCode)",
+          "score": 40.4,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "SWE-Atlas-QnA",
+          "score": 58.6,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "FrontierCode 2.0 (OpenCode)",
+          "score": 21.3,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "ArtificialAnalysis Cyber Index",
+          "score": 36.4,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "CWE-Bench-AA",
+          "score": 55.8,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "DeepsecBench-AA (F2)",
+          "score": 24.3,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+        },
+        {
+          "name": "CyberGym-E2E-AA",
+          "score": 29,
+          "source": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
         }
       ]
     },
@@ -2424,7 +2559,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1382.81,
+          "score": 1382.35,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -3457,7 +3592,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1127.8,
+          "score": 1127.68,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -4801,7 +4936,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1435,
+          "score": 1436,
           "source": "https://lmarena.ai/"
         },
         {
@@ -5056,7 +5191,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1024.64,
+          "score": 1024.52,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -5609,7 +5744,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 766.98,
+          "score": 766.78,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {

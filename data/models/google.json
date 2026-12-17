@@ -384,6 +384,11 @@
           "name": "AA Output Tokens per Task",
           "score": 141630.83,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1521,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -738,6 +743,11 @@
           "name": "AA Output Tokens per Task",
           "score": 154405.61,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1507,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -1089,7 +1099,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1539,
+          "score": 1538,
           "source": "https://lmarena.ai/"
         }
       ]
@@ -1387,7 +1397,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1636.33,
+          "score": 1636.15,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -1627,7 +1637,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1528,
+          "score": 1531,
           "source": "https://lmarena.ai/"
         }
       ]
@@ -1795,7 +1805,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1446.41,
+          "score": 1447.06,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -2355,7 +2365,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1501,
+          "score": 1499,
           "source": "https://lmarena.ai/"
         }
       ]
@@ -2443,7 +2453,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1435.13,
+          "score": 1435.15,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -2556,7 +2566,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1318.11,
+          "score": 1317.61,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -2804,7 +2814,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1407.91,
+          "score": 1408.35,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -3044,7 +3054,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1489,
+          "score": 1490,
           "source": "https://lmarena.ai/"
         }
       ]
@@ -3142,7 +3152,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1372.63,
+          "score": 1373.03,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -3245,7 +3255,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1330.97,
+          "score": 1332.13,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         }
       ]
@@ -3498,7 +3508,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1295.3,
+          "score": 1295.26,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -3926,7 +3936,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 997.5,
+          "score": 997.23,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -4555,7 +4565,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 331.31,
+          "score": 331.08,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         }
       ]
@@ -5188,7 +5198,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1214.1,
+          "score": 1213.56,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -6188,7 +6198,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 629.64,
+          "score": 629.41,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -6597,7 +6607,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1434,
+          "score": 1435,
           "source": "https://lmarena.ai/"
         },
         {
@@ -7082,7 +7092,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 575.58,
+          "score": 575.35,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -7672,7 +7682,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": -26.65,
+          "score": -26.89,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -8362,7 +8372,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": -177.9,
+          "score": -178.14,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -9085,7 +9095,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 440.72,
+          "score": 440.48,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -10928,7 +10938,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 801.54,
+          "score": 801.33,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -14973,7 +14983,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 465.76,
+          "score": 465.53,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -16298,7 +16308,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": -398.18,
+          "score": -398.42,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -16510,7 +16520,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": -398.41,
+          "score": -398.65,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {

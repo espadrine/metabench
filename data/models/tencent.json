@@ -538,7 +538,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1071.6,
+          "score": 1071.57,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -548,7 +548,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1440,
+          "score": 1442,
           "source": "https://lmarena.ai/"
         }
       ]

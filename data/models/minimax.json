@@ -177,6 +177,11 @@
           "name": "THU-ResearchMath",
           "score": 44.3,
           "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "name": "LMArena Text",
+          "score": 1446,
+          "source": "https://lmarena.ai/"
         }
       ]
     },
@@ -325,7 +330,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1469.5,
+          "score": 1469.24,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -848,7 +853,7 @@
         },
         {
           "name": "LMArena Text",
-          "score": 1426,
+          "score": 1425,
           "source": "https://lmarena.ai/"
         },
         {
@@ -923,7 +928,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1252.84,
+          "score": 1252.48,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
@@ -1586,7 +1591,7 @@
         },
         {
           "name": "GDPval-AA",
-          "score": 1018.56,
+          "score": 1018.26,
           "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
         },
         {
