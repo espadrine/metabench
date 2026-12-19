@@ -465,6 +465,7 @@ function findModel(aaModelName, models) {
 const modelNameFromAA = {
   // AABench name: Our data name
   // Append the latest at the top.
+  "Muse Glimmer 1.5 (Xhigh)": "Muse Glimmer 1.5",
   "Mistral 5 Flash (Max)": "Mistral 5 Flash Preview",
   "Mistral 5 Nano (Max)": "Mistral 5 Nano Preview",
   "Nanbeige4.3-3B": "Nanbeige 4.3-3B",

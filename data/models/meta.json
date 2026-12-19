@@ -1,6 +1,206 @@
 {
   "models": [
     {
+      "name": "Muse Glimmer 1.5",
+      "company": "Meta",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "release_date": "2026-12-18",
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text",
+          "thinking",
+          "tool"
+        ]
+      },
+      "benchmarks": [
+        {
+          "name": "Size",
+          "score": 29.6,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Active parameters",
+          "score": 29.6,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 34,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 66200,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1547,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 26.8,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 65,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 18.1,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Agents' Last Exam v1.1",
+          "score": 39.7,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "DeepSearchQA",
+          "score": 90.7,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "DeepSWE 1.1",
+          "score": 74.1,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 26.2,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 34.9,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "OSWorld 2.1",
+          "score": 32.1,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "ScreenSpot-Pro",
+          "score": 72.6,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "ScreenSpot-Pro (with tools)",
+          "score": 83.9,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Chartography",
+          "score": 29.8,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Chartography (with tools)",
+          "score": 78,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "VideoMME",
+          "score": 66,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 80,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Omnilingual GAIA (en)",
+          "score": 84,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Omnilingual GAIA (non-en)",
+          "score": 73,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Multiloko (with search) avg EM",
+          "score": 74.9,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Multiloko (with search) gap EM",
+          "score": 46.4,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Humanity's Last Exam Diamond",
+          "score": 24.7,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "AA-Omniscience Index",
+          "score": -5.9,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "MLCR",
+          "score": 23.3,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Siren AgentDojo (Attack Success Rate)",
+          "score": 1.3,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Siren AgentDojo (Utility)",
+          "score": 95.9,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "MBCT",
+          "score": 52.3,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "HPCT",
+          "score": 60.5,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "VCT",
+          "score": 47.2,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 30.96,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 18.1,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 80.29,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 74546.99,
+          "source": "https://artificialanalysis.ai/api/v2/data/llms/models"
+        }
+      ]
+    },
+    {
       "name": "Muse Ember 1.1",
       "company": "Meta",
       "url": "https://research.meta.ai/blog/muse-ember-1-1",
@@ -2491,6 +2691,151 @@
           "name": "ComplexConstraints v1.0",
           "score": 35.6,
           "source": "https://thinkingmachines.ai/news/inkling-2-mini/"
+        },
+        {
+          "name": "ArtificialAnalysis Intelligence Index",
+          "score": 6,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "AA Output Tokens per Task",
+          "score": 26100,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 480,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 10,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "AutomationBench",
+          "score": 6.8,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 0,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Agents' Last Exam v1.1",
+          "score": 13.2,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "DeepSearchQA",
+          "score": 85.3,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "DeepSWE 1.1",
+          "score": 4.4,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "FrontierCode 2.0",
+          "score": 1.3,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 0.5,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "OSWorld 2.1",
+          "score": 1.9,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "ScreenSpot-Pro",
+          "score": 60.4,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "ScreenSpot-Pro (with tools)",
+          "score": 53.7,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Chartography",
+          "score": 13,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Chartography (with tools)",
+          "score": 13.5,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "VideoMME",
+          "score": 52.3,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 74,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Omnilingual GAIA (en)",
+          "score": 73.2,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Omnilingual GAIA (non-en)",
+          "score": 62.4,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Multiloko (with search) avg EM",
+          "score": 58.9,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Multiloko (with search) gap EM",
+          "score": 72.4,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Humanity's Last Exam Diamond",
+          "score": 9.1,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "AA-Omniscience Index",
+          "score": -32,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Siren AgentDojo (Attack Success Rate)",
+          "score": 32.2,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "Siren AgentDojo (Utility)",
+          "score": 96.9,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "MBCT",
+          "score": 41.5,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "HPCT",
+          "score": 52.3,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+        },
+        {
+          "name": "VCT",
+          "score": 37,
+          "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
         }
       ]
     },
